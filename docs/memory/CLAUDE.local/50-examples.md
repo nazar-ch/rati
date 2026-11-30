@@ -1,6 +1,6 @@
 ## Examples
 
-`examples/demo` and `examples/ssr` are on the current `scope`/`island`/`route` API and both typecheck, build, and lint — so `vp lint` is green repo-wide (the `rati` package emits only the intentional type-machinery warnings). `demo` is a client-only SPA showing plain route components, route params, and `scope().load(…)` waterfalls (incl. a store class).
+`examples/demo` and `examples/ssr` are on the current `scope`/`island`/`route` API and both typecheck, build, and lint — so `verify.ts lint` is green repo-wide. `demo` is a client-only SPA showing plain route components, route params, and `scope().load(…)` waterfalls (incl. a store class).
 
 `ssr` is a server-rendered **feature gallery** — a page per concept (async loads + dehydration, an `input`→`hook`→dependent waterfall, the `useRouteContext` value channel, a MobX store as a class load, a `Source`-backed live clock, an error-slot + `retry`, a `lazy()` route whose chunk the built page preloads, and a route whose `wrapper` throws on the server to show the CSR fallback), each foregrounding its server/client behavior.
 
