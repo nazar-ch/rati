@@ -4,7 +4,7 @@ React's Suspense machinery produces more distinct situations than "pending shows
 
 ## S1 — Suspend-and-replay during resolution
 
-A Step that `use()`es a pending promise throws it; React discards the render and replays the whole Step body when the promise settles. Render-phase work repeats freely. **Contract:** producers run once per inner-tree generation regardless of replays — the bucket cache on the mandala's committed ref exists for exactly this (a Step-local cell would re-run its load and re-suspend on a fresh promise forever). **Coverage:** the smoke property's exactly-one-run assert (`fuzz/mandala.smoke.fuzz.test.tsx`); `island.dom.test.tsx` waterfall tests.
+A Step that `use()`es a pending promise throws it; React discards the render and replays the whole Step body when the promise settles. Render-phase work repeats freely. **Contract:** producers run once per inner-tree generation regardless of replays — the bucket cache on the mandala's committed ref exists for exactly this (a Step-local cell would re-run its load and re-suspend on a fresh promise forever). **Coverage:** the smoke property's exactly-one-run assert (`fuzz/mandala.smoke.dom.fuzz.test.tsx`); `island.dom.test.tsx` waterfall tests.
 
 ## S2 — Retry delivery is environment-sensitive (test-facing)
 
