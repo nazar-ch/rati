@@ -1,4 +1,4 @@
-# Island — product statements
+# Island — product requirements
 
 ¶¶ The product-level stances an island answers to: its slots, when its component renders, how it re-resolves, retries and refreshes, and what a subtree can read from it. What a scope declares is the Scope area's; the shape of a failure is the Errors area's; what an island does under a server render is the Server rendering area's.
 

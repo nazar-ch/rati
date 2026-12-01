@@ -1,4 +1,4 @@
-# Development — product statements
+# Development — product requirements
 
 ¶¶ The engineering-direction stances the package answers to: what rati is built for, how its surface is named, what the core depends on, and how a change reaches consumers. The behavior of any one feature is its own area's.
 

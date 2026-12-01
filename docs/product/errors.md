@@ -1,4 +1,4 @@
-# Errors — product statements
+# Errors — product requirements
 
 ¶¶ The product-level stances every failure answers to, kept alike across a scope's loads, a source, the data primitives and the server render: the one shape a failure takes, how it is classified, and what a classification means. What a slot does with a failure is the Island area's; what status a failure earns is the Server rendering area's.
 

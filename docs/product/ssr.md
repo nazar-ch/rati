@@ -1,4 +1,4 @@
-# Server rendering — product statements
+# Server rendering — product requirements
 
 ¶¶ The product-level stances server rendering answers to: the render model, what crosses to the client, response statuses, redirects, and the server pieces an app assembles. The document head is the Head area's; what a route is, the Routing area's.
 
