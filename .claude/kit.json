@@ -75,4 +75,9 @@
         "ceiling": { "spec-ids/paragraph": 18 },
         "reason": "rati's `¶¶` blocks in its product docs, counted when kit◊PE-08 pinned the release that reads them as paragraphs; rati's own product-exits effort, planned on jnana-kit's product-exits results, lowers the ceiling and deletes the key",
     },
+
+    "starKinds": {
+        "state": "off",
+        "reason": "rati's stars state no kind, and on 2026-12-01 no effort plans their classification; the effort that classifies them deletes the key",
+    },
 }
