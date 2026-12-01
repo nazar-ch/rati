@@ -1,12 +1,13 @@
 ## Toolchain
 
-Type-checking is **tsc** run from the workspace root as `yarn run -T tsc`, and lint/format config lives in the root `vite.config.ts` `lint`/`fmt` blocks. The toolchain's detail (e.g. the pinned versions, the `.d.ts` emit, the lint deviations) is docs/current/internals.md §Toolchain.
+Type-checking is **tsc**, and lint/format config lives in the root `vite.config.ts` `lint`/`fmt` blocks. The toolchain's detail (e.g. the pinned versions, the `.d.ts` emit, the lint deviations) is docs/current/internals.md §Toolchain.
 
 ```bash
-vp run rati#build         # vite lib bundle + tsc emits dist/*.d.ts
-verify.ts typecheck       # tsc -b over every program tsconfig.programs.json names
-vp run rati#test          # Vitest (runtime + *.test-d.ts type tests via the tsc checker)
-verify.ts                     # the gate
+vp run rati#build           # vite lib bundle + tsc emits dist/*.d.ts
+verify.ts typecheck         # tsc -b over every program tsconfig.programs.json names
+verify.ts test <file|dir>   # Vitest (runtime + *.test-d.ts type tests via the tsc checker)
+verify.ts lint -- <path>    # the type-aware lint over these paths
+verify.ts                   # the gate
 ```
 
 <!--r-->
