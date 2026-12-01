@@ -1,4 +1,4 @@
-# Routing — product statements
+# Routing — system requirements
 
 ¶¶ The product-level stances the router answers to: routes and their table, params, links and navigation, redirects, history and code splitting. What a route resolves before rendering is the Island area's; what the server answers for a route is the Server rendering area's.
 

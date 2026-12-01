@@ -1,4 +1,4 @@
-# Scope — product statements
+# Scope — system requirements
 
 ¶¶ The product-level stances a scope answers to: what a screen declares, how its loads are scheduled, what a load can be, and what a load's result is not. How an island shows a scope resolving is the Island area's; how a failure is shaped is the Errors area's.
 

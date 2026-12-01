@@ -1,4 +1,4 @@
-# Data — product statements
+# Data — system requirements
 
 ¶¶ The product-level stances the data primitives answer to: what each owns, where data lives, how a refresh and a write behave, how a primitive enters a scope, and what a form is. What an island does with the first load is the Island area's; the shape of a failure is the Errors area's.
 
