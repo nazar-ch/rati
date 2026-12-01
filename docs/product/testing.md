@@ -1,4 +1,4 @@
-# Testing and tracing — product requirements
+# Testing and tracing — system requirements
 
 ¶¶ The product-level stances the test kit and the tracers answer to: what an app can drive by hand, what a test can prove, and what a developer can watch. How rati's own suites are organized is docs/current/internals.md §Testing, never this file.
 

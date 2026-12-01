@@ -1,4 +1,4 @@
-# Head — product requirements
+# Head — system requirements
 
 ¶¶ The product-level stances the document head answers to: the title and per-page metadata, which declaration wins, and what the server-rendered head means on the client. How the server assembles the page is the Server rendering area's.
 
