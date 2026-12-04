@@ -1,3 +1,4 @@
+import { scaledMs } from '@jnana-app/kit/lib/time-scale';
 import type { Parameters } from 'fast-check';
 
 /*
@@ -61,5 +62,5 @@ export function byLevel(base: number, perLevel: number): number {
  * sits above the default too, since a parallel `yarn ci` pass contends. A hang-catcher.
  */
 export function fuzzTimeout(): number {
-    return Math.max(30_000, (envInt('FUZZ_RUNS') ?? 0) * 30);
+    return scaledMs(Math.max(30_000, (envInt('FUZZ_RUNS') ?? 0) * 30));
 }
