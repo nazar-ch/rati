@@ -1,5 +1,7 @@
 import { describe, test, expect, afterEach } from 'vite-plus/test';
 
+import { scaledMs } from '@jnana-app/kit/lib/time-scale';
+
 import { island } from '../../island/island.js';
 import { scope, input } from '../../scope/scope.js';
 import { prerenderToString, ssrRender, controllableSource, cleanup } from '../../testing/index.js';
@@ -75,7 +77,7 @@ describe('settleTimeout — the hung-render diagnostic', () => {
             loading: () => <div>loading slot</div>,
         });
 
-        const html = await prerenderToString(<Island />, { settleTimeout: 5000 });
+        const html = await prerenderToString(<Island />, { settleTimeout: scaledMs(5000) });
         expect(html).toContain('hello');
         expect(html).not.toContain('loading slot');
     });
