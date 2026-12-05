@@ -68,10 +68,4 @@
         "state": "off",
         "reason": "rati's product lines carry `{proposed}`, the lifecycle token kit◊SYS-76 removed from the lines' grammar, and the user handles them apart from the gate (kit◊SYS-65#8); the change that converts them deletes the key",
     },
-
-    "specParagraphs": {
-        "state": "count",
-        "ceiling": { "spec-ids/paragraph": 18 },
-        "reason": "rati's `¶¶` blocks in its product docs, counted when kit◊PE-08 pinned the release that reads them as paragraphs; rati's own product-exits effort, planned on jnana-kit's product-exits results, lowers the ceiling and deletes the key",
-    },
 }
