@@ -1,7 +1,7 @@
 ---
 area: the trust boundaries: ssr/{payload,html,renderApp,headTags}, mandala/hydration, server/{requestHandler,node} (static files, headers, redirects), router URL/param handling, vite plugin dev server
 needs: —
-status: open
+status: draft
 ---
 
 # REV-05 — security

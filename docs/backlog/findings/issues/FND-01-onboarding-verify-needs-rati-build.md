@@ -1,7 +1,7 @@
 ---
 area: ci, dx
 needs:
-status: open
+status: draft
 ---
 
 # FND-01 — the pre-push `verify` gate is not self-contained on a fresh checkout

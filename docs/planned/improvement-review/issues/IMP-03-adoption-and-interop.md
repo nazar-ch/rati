@@ -1,7 +1,7 @@
 ---
 area: docs/research/ (output); the public surface + examples as the walked path; a scratch consumer app as the instrument
 needs: — (best after scope-and-island lands)
-status: open
+status: draft
 ---
 
 # IMP-03 — adoption & interop friction

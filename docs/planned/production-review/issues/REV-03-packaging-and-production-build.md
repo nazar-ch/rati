@@ -1,7 +1,7 @@
 ---
 area: packages/rati/package.json (exports map, files, peers, sideEffects), the vite lib build + tsgo emit, minified consumer builds, examples as build evidence
 needs: — (suggested first lens: it gates trusting production builds elsewhere)
-status: open
+status: draft
 ---
 
 # REV-03 — packaging & production build

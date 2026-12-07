@@ -1,7 +1,7 @@
 ---
 area: every subscribe/attach/listener/timer/cache across packages/rati/src (excluding data/): mandala buckets + channels, Source attach/detach, router + history + scrollRestoration, stores, vite plugin (HMR), server handles
 needs: — (best after scope-and-island lands — SI adds timers and kept buckets to audit)
-status: open
+status: draft
 ---
 
 # REV-04 — lifecycle, teardown & leaks

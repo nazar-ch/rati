@@ -1,7 +1,7 @@
 ---
 area: package.json, .claude/kit.json
 needs:
-status: open
+status: draft
 ---
 
 # FND-11 — the declared verify gate cannot run: there are no `verify:*` scripts

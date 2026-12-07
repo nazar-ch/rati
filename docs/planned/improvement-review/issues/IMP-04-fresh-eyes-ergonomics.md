@@ -1,7 +1,7 @@
 ---
 area: docs/research/ (output); the whole public API as the subject
 needs: — (best after scope-and-island lands)
-status: open
+status: draft
 ---
 
 # IMP-04 — fresh-eyes ergonomics
