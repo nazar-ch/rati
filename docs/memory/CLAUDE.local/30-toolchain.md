@@ -12,9 +12,9 @@ verify.ts                   # the gate
 
 <!--r-->
 
-**Never run `dprint fmt` yourself.** Reflow Markdown with `$JNANA_KIT_HOME/tools/checks/dprint-mangle-scan/dprint-mangle-scan.ts --fmt <file.md…>`, which the gate's failure names as an absolute path.
+**Never run `dprint fmt` yourself.** Reflow Markdown with `kit.ts fmt-markdown <file.md…>`, the mangle scan's own `--fmt` mode.
 
-evidence: a bare reflow bypasses the mangle scan, and dprint cannot see its own damage (kit◊FND-47). The bare `dprint-mangle-scan.ts` left `PATH` with kit◊KC-14, which is why the invocation is spelled out.
+evidence: a bare reflow bypasses the mangle scan, and dprint cannot see its own damage (kit◊FND-47). The bare `dprint-mangle-scan.ts` left `PATH` with kit◊KC-14, and `kit.ts fmt-markdown` runs it from `PATH` (kit◊STR-28).
 
 <!--/r-->
 
