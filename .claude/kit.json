@@ -68,4 +68,9 @@
         "state": "off",
         "reason": "rati's product lines carry `{proposed}`, the lifecycle token kit◊SYS-76 removed from the lines' grammar, and the user handles them apart from the gate (kit◊SYS-65#8); the change that converts them deletes the key",
     },
+
+    "containerDeclarations": {
+        "state": "off",
+        "reason": "rati holds no map, so `packages/`, the one container the rule finds, has no declaration; a consumer's high level is drawn after the kit's (kit◊SYS-98#13), and the session that draws rati's, which no record holds yet, declares its containers and deletes the key",
+    },
 }
