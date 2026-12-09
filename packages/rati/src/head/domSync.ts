@@ -10,7 +10,7 @@ export const RATI_HEAD_ATTRIBUTE = 'data-rati-head';
 /**
  * The marker's value says who wrote the tag. Only `server` is evidence of a rati prerender,
  * which HeadProvider reads on mount to pick the store's phase: a client-only app's root
- * unmount leaves its own marked metas behind (docs/current/internals.md).
+ * unmount leaves its own marked metas behind (docs/internals.md).
  */
 export const RATI_HEAD_SERVER = 'server';
 export const RATI_HEAD_CLIENT = 'client';

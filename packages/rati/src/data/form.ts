@@ -24,7 +24,7 @@ import { toSourceError, type SourceError } from '../scope/source.js';
     action, and React's action-completion form reset pushes every controlled input
     back to its mount-time value — erasing the draft on exactly the submits the
     user must correct. `onSubmit` + `preventDefault` is the wiring, as
-    docs/current/public/guide.md shows for React Aria Components.
+    docs/public/guide.md shows for React Aria Components.
 */
 
 /** Thrown by a submit handler (typically built by the API layer from a 422). */

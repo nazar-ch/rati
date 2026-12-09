@@ -1,6 +1,6 @@
 /*
     `loadingDelayMs` — the island's "don't flash a spinner" gate, one per mandala instance;
-    the design is docs/current/internals.md.
+    the design is docs/internals.md.
 */
 
 export class LoadingDelay {

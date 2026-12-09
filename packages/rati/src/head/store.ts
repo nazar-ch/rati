@@ -3,7 +3,7 @@ import { deepEqual } from '../util/utils.js';
 /*
     Document-head management: the store. Its mechanism — render-phase registration,
     effect-phase confirmation, dedupe by registration sequence, the one-way phase — is
-    docs/current/internals.md.
+    docs/internals.md.
 */
 
 export type MetaTag = { name?: string; property?: string; content: string };

@@ -2,7 +2,7 @@
 
 What breaks and what it maps to, per release, because rati is pre-1.0, every bump can break a consumer, and a consumer moving its pinned URL reads this first. Removals are listed with their replacements; additions only when a consumer needs to act. Started at 0.6.3 (FND-05); earlier releases are not reconstructed.
 
-**Write the entry when you make the change, not when you release it** — in the `## Unreleased` section below, in the same commit as the behavior. Releasing then only retitles that section (the step is in docs/current/RELEASING.md); it is never the moment the notes get *written*. 0.7.0 is why: the release-time step was the whole convention, the first release after it shipped with no entry at all, and the consumer that adopted it read `git log v0.6.3..v0.7.0` instead. An empty `## Unreleased` at release time is a real answer — it means nothing consumer-visible changed, and the entry says so in one line.
+**Write the entry when you make the change, not when you release it** — in the `## Unreleased` section below, in the same commit as the behavior. Releasing then only retitles that section (the step is in docs/RELEASING.md); it is never the moment the notes get *written*. 0.7.0 is why: the release-time step was the whole convention, the first release after it shipped with no entry at all, and the consumer that adopted it read `git log v0.6.3..v0.7.0` instead. An empty `## Unreleased` at release time is a real answer — it means nothing consumer-visible changed, and the entry says so in one line.
 
 ## Unreleased
 
@@ -34,7 +34,7 @@ Added:
 
 ## 0.6.3 — 2026-07-25
 
-The stores subsystem left the package: apps own their store container, and the router is the one store rati still provides ([docs/research/stores-and-router.md] (docs/research/stores-and-router.md)).
+The stores subsystem left the package: apps own their store container, and the router is the one store rati still provides ([work/research/stores-and-router.md] (work/research/stores-and-router.md)).
 
 Removed → replacement:
 

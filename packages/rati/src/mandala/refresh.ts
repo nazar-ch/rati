@@ -4,7 +4,7 @@ import { deepEqual } from '../util/utils.js';
 
 /*
     Selective scope refresh — the cell model and the per-mandala controller behind
-    `useScopeControls`; the design is docs/current/internals.md. Only promise loads are
+    `useScopeControls`; the design is docs/internals.md. Only promise loads are
     refreshable: sources refresh themselves, hook loads re-run every render, and a static
     entry has no producer.
 */
@@ -93,7 +93,7 @@ export function makeProducedCell<Body extends CellBody>(
 export type SourceEntry = { source: Source<unknown>; detach: (() => void) | null };
 
 // One level's data cells, built once, on the mandala's committed ref so a `use()` suspension
-// cannot rebuild them (docs/current/internals.md). A cascade source swap replaces `sources`,
+// cannot rebuild them (docs/internals.md). A cascade source swap replaces `sources`,
 // re-keying the Step's effects; `abort` is the level's cancellation handle.
 export type Bucket = {
     cells: Map<string, Cell>;

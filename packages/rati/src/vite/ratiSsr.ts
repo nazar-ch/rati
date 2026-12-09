@@ -278,7 +278,7 @@ async function reply(
 
     return {
         // Already the baseline policy — catch-all → 404, a not-available load → 404, a
-        // failed load → 500. See docs/current/public/ssr.md.
+        // failed load → 500. See docs/public/ssr.md.
         status: result.status,
         headers: { 'Content-Type': 'text/html; charset=utf-8' },
         body: await assemble(server, options, result, url, originalUrl),
@@ -315,7 +315,7 @@ async function assemble(
  * decodes the URL for its html hooks and throws a URIError after the app rendered its 404,
  * which production serves. Escaping every `%` makes the retry total. Never a decode probe up
  * front: the bundler drops it as an unused pure call, and the published plugin ships the
- * identity function (docs/current/internals.md).
+ * identity function (docs/internals.md).
  */
 async function transformHtml(
     server: ViteDevServer,
@@ -340,7 +340,7 @@ async function loadRender(server: ViteDevServer, entry: string): Promise<RenderF
     if (typeof render !== 'function') {
         throw new Error(
             `rati:ssr — ${entry} does not export \`render\`. A rati server entry exports ` +
-                `\`render(url)\` returning renderApp(…)'s result; see docs/current/public/ssr.md. ` +
+                `\`render(url)\` returning renderApp(…)'s result; see docs/public/ssr.md. ` +
                 `Point elsewhere with ratiSsr({ entry }).`,
         );
     }

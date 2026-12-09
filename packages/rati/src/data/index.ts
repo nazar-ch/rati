@@ -1,7 +1,7 @@
 /*
     rati/data — experimental MobX-shaped data primitives, each owning one moment of an app's
     data; the read-side ones bridge to scope loads through `source()`. Their design is
-    docs/current/internals.md.
+    docs/internals.md.
 */
 
 export { query, type Query, type QueryOptions, type QueryPhase, type ReadyQuery } from './query.js';

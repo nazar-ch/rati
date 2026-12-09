@@ -1,6 +1,6 @@
 /*
     `retry` — the island's automatic re-resolution of a failed run, one per mandala instance;
-    the design is docs/current/internals.md.
+    the design is docs/internals.md.
 */
 
 import type { SourceError } from '../scope/source.js';

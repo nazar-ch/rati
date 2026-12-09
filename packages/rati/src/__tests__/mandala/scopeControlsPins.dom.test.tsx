@@ -23,7 +23,7 @@ afterEach(cleanup);
 
 /*
     The deterministic pins for the refresh machinery. They guard the contract
-    docs/current/public/reference.md states for `useScopeControls`, never the mechanism.
+    docs/public/reference.md states for `useScopeControls`, never the mechanism.
 */
 
 describe('selective refresh — races', () => {
@@ -275,7 +275,7 @@ describe('selective refresh — races', () => {
 describe('selective refresh — cascade semantics', () => {
     // Pin 3. The cascade is transitive (a → b → c) and stops at the first link whose
     // value did not move: the `useScopeControls` promise of
-    // docs/current/public/reference.md, applied at every hop.
+    // docs/public/reference.md, applied at every hop.
     test('a transitive cascade: an equal middle link cuts the chain, a changed one carries it', async () => {
         let aValue = 1;
         const runs = { a: 0, b: 0, c: 0 };

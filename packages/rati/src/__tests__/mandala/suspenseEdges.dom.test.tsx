@@ -168,7 +168,7 @@ describe('S8 — a mid-tree source dropping to pending', () => {
     // Pin 12. Unlike S4's hide, a committed source going ready → pending renders the
     // loading slot as ordinary children: the levels below unmount for real. Their data
     // cells stay cached on the mandala's buckets, so recovering onto the same value
-    // renders them again with NO PRODUCER RE-RUNS, as docs/current/public/reference.md
+    // renders them again with NO PRODUCER RE-RUNS, as docs/public/reference.md
     // states for sources. The deeper source's attach/detach churn through the window is
     // the engine's choice — only the bounds are asserted (S8).
     test('recovering onto the same value re-renders the levels below with no producer re-runs', async () => {
