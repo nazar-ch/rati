@@ -14,7 +14,7 @@ import { controllableSource, flush } from '../../testing/index.js';
     A source key's new value must reach the loads that read it, as a promise settle's does:
     the resolver runs each new source snapshot through the equals gate and calls
     `valueChanged` when it moves, which re-runs every later-level cell whose producer read
-    the key (docs/current/internals.md).
+    the key (docs/internals.md).
 */
 
 const Loading: FC = () => <div>loading...</div>;
@@ -22,7 +22,7 @@ const Loading: FC = () => <div>loading...</div>;
 afterEach(cleanup);
 
 describe('a cascade reaches through a source key', () => {
-    // The promise docs/current/public/reference.md makes for `refresh`: "a changed value
+    // The promise docs/public/reference.md makes for `refresh`: "a changed value
     // re-runs exactly the downstream loads whose producers read the key", a source `b`
     // included — once its replacement settles on a new value, `c` re-runs over it.
     test('a changed refresh cascades through a re-created source to its readers', async () => {

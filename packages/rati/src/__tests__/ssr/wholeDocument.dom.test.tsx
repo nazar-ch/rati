@@ -20,7 +20,7 @@ import { renderToHtml } from '../../ssr/renderToHtml.js';
 
 /*
     @kit long: 2
-    The whole-document pattern of docs/current/public/ssr.md end to end: React renders `<html>`,
+    The whole-document pattern of docs/public/ssr.md end to end: React renders `<html>`,
     `headTags` and the payload splice in OUTSIDE the React tree, and the client hydrates
     `document` without reconciling or duplicating the spliced tags. Then its failure path: a
     throwing render gets a document synthesized from the assets, which the client boots with
@@ -225,7 +225,7 @@ describe('the CSR fallback', () => {
         expect(document.title).toBe('Torcal · Site');
         // The entry that is running this render survived the mount that it started.
         expect(document.querySelector('script[src="/assets/entry-a1b2.js"]')).not.toBeNull();
-        // The point of the client entry's branch (docs/current/public/ssr.md): hydrating
+        // The point of the client entry's branch (docs/public/ssr.md): hydrating
         // this document instead would reach the same page THROUGH recovery, and tell the
         // reader's console about it on every fallback.
         expect(recovered).not.toHaveBeenCalled();
@@ -236,7 +236,7 @@ describe('the CSR fallback', () => {
 /*
     The canary for `createRoot(document)`, which the fallback above rests on and react.dev does
     not document: a React release narrowing the container fails here, never in a consumer's 500
-    path. docs/current/public/ssr.md names the escape hatch.
+    path. docs/public/ssr.md names the escape hatch.
 */
 describe('createRoot(document) — the React contract the fallback rests on', () => {
     test('renders a synthesized minimal document into a working page', async () => {

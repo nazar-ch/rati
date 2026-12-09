@@ -28,7 +28,7 @@ import { deepEqual } from '../util/utils.js';
 
 /*
     The mandala — the one engine under `island()` and `route()`, internal by name: callers see
-    `island` / `route`, never "mandala". Its design is docs/current/internals.md.
+    `island` / `route`, never "mandala". Its design is docs/internals.md.
 */
 
 type MandalaFallbackProps<S extends Scope<any>> = {
@@ -617,7 +617,7 @@ export function createMandala<S extends Scope<any>>(
 
         // `Shared.slot`: the loading slot, or the kept run standing in for it — for the whole
         // re-resolution under `keepStale`, until the deadline under a bare `loadingDelayMs`.
-        // Built once here so all three sites share one element (docs/current/internals.md).
+        // Built once here so all three sites share one element (docs/internals.md).
         const kept = keptRef.current;
         const showKept = kept !== null && (keepStale || held);
         const slot = showKept ? (

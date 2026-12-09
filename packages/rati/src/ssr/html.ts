@@ -1,6 +1,6 @@
 /*
     HTML assembly: a `rendered` result and a shell in, a page out — the template and whole-document
-    patterns docs/current/public/ssr.md describes. `rati/vite` dev and `rati/server` share it, so
+    patterns docs/public/ssr.md describes. `rati/vite` dev and `rati/server` share it, so
     dev and production pages match; a value with nowhere to go throws with the fix.
 */
 

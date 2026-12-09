@@ -1,7 +1,7 @@
 /*
     The router's reference model — the routing contract's semantics as plain JS, importing nothing
     from the router: where the engine compiles a regex, the model walks segments
-    (docs/current/internals.md). Mid-segment params are outside its ground.
+    (docs/internals.md). Mid-segment params are outside its ground.
 */
 
 /** Mirrors the store's documented cap. The model's own follow uses it only to decide when

@@ -1,6 +1,6 @@
 /*
     The mandala's reference model — the contract's semantics as plain JS, importing nothing from
-    the engine (docs/current/internals.md) — plus the vocabulary the harness and commands share.
+    the engine (docs/internals.md) — plus the vocabulary the harness and commands share.
 */
 
 /*

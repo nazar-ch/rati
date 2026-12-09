@@ -3,7 +3,7 @@ import { asSourceError, type SourceError } from '../scope/source.js';
 /*
     `ssrErrors: 'dehydrate'` — the server's half: the Step waits on a rejection-proof twin,
     keyed by promise, so a failed load becomes the island's error slot in the HTML. The design
-    is docs/current/internals.md.
+    is docs/internals.md.
 */
 
 /** A load's rejection, in the shape a resolved promise can carry. */

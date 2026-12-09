@@ -8,7 +8,7 @@ import type { SourceError } from '../scope/source.js';
     SSR data hydration for mandalas: resolved promise values, live-source seeds and
     dehydrated failures cross the wire keyed by the mandala's `useId()`, then the scope key, so
     the client short-circuits them and hydrates synchronously. The design is
-    docs/current/internals.md.
+    docs/internals.md.
 */
 
 // mandalaId (useId) -> scope key -> dehydrated value (or live-source seed).

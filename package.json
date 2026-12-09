@@ -14,8 +14,8 @@
         "upgrade-yarn": "corepack use yarn@stable",
         "upgrade-node": "vp env install",
         "ci": "node scripts/ci.ts",
-        "prepare": "vp config",
-        "postinstall": "vp config"
+        "prepare": "vp config --hooks-dir config/git-hooks",
+        "postinstall": "vp config --hooks-dir config/git-hooks"
     },
     "devDependencies": {
         "@jnana-app/commands": "catalog:",

@@ -50,7 +50,7 @@ import { is, deepEqual } from '../util/utils.js';
 
 /*
     The mandala's resolution mechanics: a scope's levels compile into nested `Step` components,
-    one per level, and React is the resolver. The design is docs/current/internals.md.
+    one per level, and React is the resolver. The design is docs/internals.md.
 */
 
 // Flatten the scope's prevScope links into ordered levels (level 0 first).
@@ -153,7 +153,7 @@ export type Shared = {
     channel: Context<unknown>;
     // What the island shows while it has no fresh content: the loading slot, the kept run
     // (`keepStale`), or nothing while `loadingDelayMs` holds it back, reporting its own
-    // phase. One element for the three sites that can show it (docs/current/internals.md).
+    // phase. One element for the three sites that can show it (docs/internals.md).
     slot: ReactNode;
     // Per-level data-cell caches, held on the mandala's committed ref (see Bucket).
     buckets: Bucket[];
@@ -447,7 +447,7 @@ function Step({ level, index, keys, hookKeys, dataKeys, prev, shared, children }
 
     // ATTACH in a LAYOUT effect, so a synchronously-ready source flips to content before paint.
     // DETACH in a PASSIVE cleanup, which React flushes after every layout cleanup, so the leaf's
-    // `.provide()` dispose runs while the sources are still attached (docs/current/internals.md).
+    // `.provide()` dispose runs while the sources are still attached (docs/internals.md).
     useLayoutEffect(() => {
         if (sources.length && navTraceEnabled()) {
             navTrace(`level ${index} source attach (pre-paint) [${dataKeys.join(',')}]`);
