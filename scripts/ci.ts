@@ -21,10 +21,10 @@
 
 import path from 'node:path';
 import process from 'node:process';
-import { fileURLToPath } from 'node:url';
 
 import { Tsc } from '@jnana-app/commands/tsc';
 import { Vp } from '@jnana-app/commands/vp';
+import { repoRootOrThrow } from '@jnana-app/kit/lib/repo-root';
 
 import {
     attached,
@@ -114,7 +114,7 @@ export async function main(
 }
 
 if (import.meta.main) {
-    const root = path.dirname(path.dirname(fileURLToPath(import.meta.url)));
+    const root = repoRootOrThrow(import.meta.dirname);
     // `vp` lives in the workspace bin, which a bare shell's PATH lacks.
     process.env['PATH'] = `${path.join(root, 'node_modules', '.bin')}:${process.env['PATH']}`;
     process.exitCode = await main(
