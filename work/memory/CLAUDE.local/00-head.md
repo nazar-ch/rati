@@ -8,7 +8,7 @@ This is the whole of what a session in this checkout is handed before it opens a
 
 ## Canonical docs — read these first
 
-The as-built docs and the *station*s, and the source of truth for what each covers.
+The as-built docs and the stations, and the source of truth for what each covers.
 
 - docs/public/ — the **guide** + **reference** of the public API (e.g. its mental model, app setup, routing, SSR), rendered by the website.
 - docs/internals.md — contributor internals (e.g. source layout, the `mandala` engine, SSR dehydration, testing, toolchain).
