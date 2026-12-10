@@ -6,12 +6,12 @@ import { act, Component, type FC, type ReactNode } from 'react';
 // reader) directly, not a router. The router tests use createTestRouter.
 import { render, screen, cleanup as rtlCleanup } from '@testing-library/react';
 
-import { island } from '../../island/island.js';
-import { useScope } from '../../mandala/channel.js';
-import { route } from '../../router/route.js';
-import { useRouteContext } from '../../router/useRouteContext.js';
-import { scope, input, type ScopeComponent } from '../../scope/scope.js';
-import { controllableSource, createTestRouter, deferred, cleanup } from '../../testing/index.js';
+import { island } from '#rati/island/island.js';
+import { useScope } from '#rati/mandala/channel.js';
+import { route } from '#rati/router/route.js';
+import { useRouteContext } from '#rati/router/useRouteContext.js';
+import { scope, input, type ScopeComponent } from '#rati/scope/scope.js';
+import { controllableSource, createTestRouter, deferred, cleanup } from '#rati/testing/index.js';
 
 // The 'product' route's context type is registered globally via the app-routes
 // augmentation in `routeContext.test-d.ts` (`RatiUserTypes['routes']`), so the

@@ -1,10 +1,10 @@
 import { describe, test, expectTypeOf } from 'vite-plus/test';
 
-import { scope, input } from '../../scope/scope.js';
-import type { Source, SourceState } from '../../scope/source.js';
-import { controllableSource, type ControllableSource } from '../../testing/controllableSource.js';
-import { deferred } from '../../testing/deferred.js';
-import { renderIsland } from '../../testing/renderIsland.js';
+import { scope, input } from '#rati/scope/scope.js';
+import type { Source, SourceState } from '#rati/scope/source.js';
+import { controllableSource, type ControllableSource } from '#rati/testing/controllableSource.js';
+import { deferred } from '#rati/testing/deferred.js';
+import { renderIsland } from '#rati/testing/renderIsland.js';
 
 describe('deferred<T> infers T through resolve', () => {
     test('resolve takes T, promise yields T', () => {

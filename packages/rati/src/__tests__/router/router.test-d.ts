@@ -2,9 +2,9 @@ import { describe, test, expectTypeOf } from 'vite-plus/test';
 
 import { type ComponentType, type FC } from 'react';
 
-import { island } from '../../island/island.js';
-import { route } from '../../router/route.js';
-import { scope, input, type ScopeComponent } from '../../scope/scope.js';
+import { island } from '#rati/island/island.js';
+import { route } from '#rati/router/route.js';
+import { scope, input, type ScopeComponent } from '#rati/scope/scope.js';
 
 const TestFC: FC = () => null;
 

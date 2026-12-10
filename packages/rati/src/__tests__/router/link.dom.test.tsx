@@ -4,10 +4,10 @@ import { type FC } from 'react';
 
 import { act, render, fireEvent, cleanup } from '@testing-library/react';
 
-import { Link } from '../../router/Link.js';
-import { route } from '../../router/route.js';
-import { RouterProvider } from '../../router/RouterProvider.js';
-import { RouterStore } from '../../router/store.js';
+import { Link } from '#rati/router/Link.js';
+import { route } from '#rati/router/route.js';
+import { RouterProvider } from '#rati/router/RouterProvider.js';
+import { RouterStore } from '#rati/router/store.js';
 
 /**
  * `<Link>` navigates to the URL the ANCHOR resolved, and decides active state against the

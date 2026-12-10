@@ -1,6 +1,6 @@
 import { describe, test, expect } from 'vite-plus/test';
 
-import { findLazyCalls, recordModuleIds } from '../../vite/lazyModules.js';
+import { findLazyCalls, recordModuleIds } from '#rati/vite/lazyModules.js';
 
 /*
     The transform's two halves, driven directly: which call sites carry a recordable

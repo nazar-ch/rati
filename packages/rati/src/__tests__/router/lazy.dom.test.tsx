@@ -5,7 +5,7 @@ import { Suspense } from 'react';
 
 import { act, render, screen, cleanup } from '@testing-library/react';
 
-import { lazy } from '../../router/lazy.js';
+import { lazy } from '#rati/router/lazy.js';
 
 beforeEach(() => {
     window.history.replaceState(null, '', 'http://localhost/');

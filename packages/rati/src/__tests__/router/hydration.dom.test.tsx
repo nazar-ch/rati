@@ -1,13 +1,13 @@
 import { describe, test, expect, vi, beforeEach, afterEach } from 'vite-plus/test';
 
-import { createBrowserHistory, createMemoryHistory } from '../../router/history.js';
-import { prepareRoute } from '../../router/prepareRoute.js';
-import { route, type GenericRouteType } from '../../router/route.js';
-import { RouterOutlet } from '../../router/RouterOutlet.js';
-import { RouterProvider } from '../../router/RouterProvider.js';
-import { RouterStore } from '../../router/store.js';
-import { scope, type ScopeComponent } from '../../scope/scope.js';
-import { ssrRender, cleanup } from '../../testing/index.js';
+import { createBrowserHistory, createMemoryHistory } from '#rati/router/history.js';
+import { prepareRoute } from '#rati/router/prepareRoute.js';
+import { route, type GenericRouteType } from '#rati/router/route.js';
+import { RouterOutlet } from '#rati/router/RouterOutlet.js';
+import { RouterProvider } from '#rati/router/RouterProvider.js';
+import { RouterStore } from '#rati/router/store.js';
+import { scope, type ScopeComponent } from '#rati/scope/scope.js';
+import { ssrRender, cleanup } from '#rati/testing/index.js';
 
 /*
     Route-level SSR round-trips through `ssrRender` / `.hydrate()`, the router wiring a

@@ -2,8 +2,8 @@ import { describe, test, expect, afterEach } from 'vite-plus/test';
 
 import { act, type FC } from 'react';
 
-import { island } from '../../island/island.js';
-import { scope, input, data, type LoadContext } from '../../scope/scope.js';
+import { island } from '#rati/island/island.js';
+import { scope, input, data, type LoadContext } from '#rati/scope/scope.js';
 import {
     cleanup,
     controllableSource,
@@ -11,7 +11,7 @@ import {
     flush,
     prerenderToString,
     renderIsland,
-} from '../../testing/index.js';
+} from '#rati/testing/index.js';
 
 /*
     The abort signal a function load receives belongs to the RUN, not the load: it fires when

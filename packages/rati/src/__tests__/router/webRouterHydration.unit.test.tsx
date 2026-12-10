@@ -1,8 +1,8 @@
 import { describe, test, expect } from 'vite-plus/test';
 
-import { createMemoryHistory } from '../../router/history.js';
-import { route } from '../../router/route.js';
-import { RouterStore, type RouterHydratedState } from '../../router/store.js';
+import { createMemoryHistory } from '#rati/router/history.js';
+import { route } from '#rati/router/route.js';
+import { RouterStore, type RouterHydratedState } from '#rati/router/store.js';
 
 const NoopComponent = () => null;
 const HomeComponent = () => <div>home</div>;

@@ -2,16 +2,16 @@ import { describe, test, expect, afterEach, beforeEach, vi } from 'vite-plus/tes
 
 import { act } from 'react';
 
-import { island } from '../../island/island.js';
+import { island } from '#rati/island/island.js';
 import {
     RetryPolicy,
     resolveRetry,
     DEFAULT_BACKOFF_MS,
     MAX_BACKOFF_MS,
-} from '../../mandala/retryPolicy.js';
-import { scope, input } from '../../scope/scope.js';
-import { NotAvailableError, type SourceError } from '../../scope/source.js';
-import { flush, renderIsland, ssrRender, cleanup } from '../../testing/index.js';
+} from '#rati/mandala/retryPolicy.js';
+import { scope, input } from '#rati/scope/scope.js';
+import { NotAvailableError, type SourceError } from '#rati/scope/source.js';
+import { flush, renderIsland, ssrRender, cleanup } from '#rati/testing/index.js';
 
 /*
     @kit long: 2

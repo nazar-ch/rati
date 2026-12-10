@@ -2,9 +2,9 @@ import { describe, test, expect, vi } from 'vite-plus/test';
 
 import { strictReadWarnings } from './strictReadWarnings.js';
 
-import { field } from '../../data/field.js';
-import { form, FormError } from '../../data/form.js';
-import { maxLength, min, minLength, pattern, required } from '../../data/validators.js';
+import { field } from '#rati/data/field.js';
+import { form, FormError } from '#rati/data/form.js';
+import { maxLength, min, minLength, pattern, required } from '#rati/data/validators.js';
 
 describe('field', () => {
     test('validates on demand, not on change — until it has errors, then every change re-checks', () => {

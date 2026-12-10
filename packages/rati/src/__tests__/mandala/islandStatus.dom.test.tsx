@@ -2,9 +2,9 @@ import { describe, test, expect, afterEach } from 'vite-plus/test';
 
 import { Component, type ReactNode } from 'react';
 
-import { useScopeControls } from '../../mandala/controls.js';
-import { scope, input } from '../../scope/scope.js';
-import { controllableSource, deferred, flush, renderIsland, cleanup } from '../../testing/index.js';
+import { useScopeControls } from '#rati/mandala/controls.js';
+import { scope, input } from '#rati/scope/scope.js';
+import { controllableSource, deferred, flush, renderIsland, cleanup } from '#rati/testing/index.js';
 
 afterEach(cleanup);
 

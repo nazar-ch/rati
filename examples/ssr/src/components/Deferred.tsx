@@ -1,6 +1,6 @@
 import { island, scope } from 'rati';
 
-import { sleep } from '../util';
+import { sleep } from '#ssr-demo/util.ts';
 
 // Where the load ran: the answer to "did this gate the document?", on which the two
 // islands below disagree.

@@ -4,11 +4,11 @@ import { autorun, observable, runInAction } from 'mobx';
 
 import { strictReadWarnings } from './strictReadWarnings.js';
 
-import { query } from '../../data/query.js';
-import { controllableProducer } from '../../testing/data/index.js';
+import { query } from '#rati/data/query.js';
+import { controllableProducer } from '#rati/testing/data/index.js';
 // A deferred fake walks a query through every phase without module mocking;
 // `controllableProducer` does it for a SEQUENCE of fetches, each call carrying its signal.
-import { deferred } from '../../testing/index.js';
+import { deferred } from '#rati/testing/index.js';
 
 afterEach(() => {
     vi.useRealTimers();

@@ -1,8 +1,8 @@
 import { describe, test, expect, beforeEach, vi } from 'vite-plus/test';
 
-import { createMemoryHistory } from '../../router/history.js';
-import { route } from '../../router/route.js';
-import { RouterStore } from '../../router/store.js';
+import { createMemoryHistory } from '#rati/router/history.js';
+import { route } from '#rati/router/route.js';
+import { RouterStore } from '#rati/router/store.js';
 
 // Every pin below holds a codec break: raw interpolation, a substring scan corrupting
 // `/x/:idx/:id`, a URIError out of setPath, a dot-only value built into a URL. The

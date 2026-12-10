@@ -6,10 +6,10 @@ import { act, createContext, StrictMode, useContext, type FC } from 'react';
 // island above; two sibling islands sharing a scope) — renderIsland covers everything else.
 import { render, screen, cleanup as rtlCleanup } from '@testing-library/react';
 
-import { island } from '../../island/island.js';
-import { useScope, useOptionalScope } from '../../mandala/channel.js';
-import { scope, input, hook } from '../../scope/scope.js';
-import { NotAvailableError } from '../../scope/source.js';
+import { island } from '#rati/island/island.js';
+import { useScope, useOptionalScope } from '#rati/mandala/channel.js';
+import { scope, input, hook } from '#rati/scope/scope.js';
+import { NotAvailableError } from '#rati/scope/source.js';
 import {
     controllableSource,
     deferred,
@@ -17,7 +17,7 @@ import {
     renderIsland,
     cleanup,
     type ControllableSource,
-} from '../../testing/index.js';
+} from '#rati/testing/index.js';
 
 const Loading: FC = () => <div>loading...</div>;
 

@@ -1,7 +1,7 @@
 import { describe, test, expectTypeOf } from 'vite-plus/test';
 
-import type { RatiUserTypes } from '../../router/route.js';
-import type { ActiveRoute, ActiveRouteOf, Router } from '../../router/router.js';
+import type { RatiUserTypes } from '#rati/router/route.js';
+import type { ActiveRoute, ActiveRouteOf, Router } from '#rati/router/router.js';
 
 /*
     The augmentation-typed surface behaves like the table-parameterized one: an `ActiveRoute`

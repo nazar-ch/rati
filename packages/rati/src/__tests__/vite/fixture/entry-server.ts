@@ -2,7 +2,7 @@
     A server entry implementing the `render(url)` contract by hand — canned results per URL, so
     a dev-server test drives the plugin's mapping without React or `renderApp`.
 */
-import type { RenderAppResult } from '../../../ssr/renderApp.js';
+import type { RenderAppResult } from '#rati/ssr/renderApp.js';
 
 type Rendered = Extract<RenderAppResult, { kind: 'rendered' }>;
 

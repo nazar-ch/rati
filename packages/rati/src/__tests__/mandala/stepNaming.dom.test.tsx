@@ -2,9 +2,9 @@ import { describe, test, expect, afterEach } from 'vite-plus/test';
 
 import { act, type FC } from 'react';
 
-import { island } from '../../island/island.js';
-import { scope, input } from '../../scope/scope.js';
-import { controllableSource, flush, renderIsland, cleanup } from '../../testing/index.js';
+import { island } from '#rati/island/island.js';
+import { scope, input } from '#rati/scope/scope.js';
+import { controllableSource, flush, renderIsland, cleanup } from '#rati/testing/index.js';
 
 /*
     The resolver names each level's `Step` for its keys (`Step(user,prefs)`). DevTools names a

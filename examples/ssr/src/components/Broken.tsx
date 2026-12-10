@@ -1,6 +1,6 @@
 import { island, scope } from 'rati';
 
-import { sleep } from '../util';
+import { sleep } from '#ssr-demo/util.ts';
 
 // A backend down for the server and up for the browser: the shape of a page whose data
 // sits behind something the render host can't reach.

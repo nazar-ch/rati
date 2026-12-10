@@ -1,8 +1,8 @@
 import { describe, test, expect } from 'vite-plus/test';
 
-import { island } from '../../island/island.js';
-import { scope, input } from '../../scope/scope.js';
-import { renderToHtml } from '../../ssr/renderToHtml.js';
+import { island } from '#rati/island/island.js';
+import { scope, input } from '#rati/scope/scope.js';
+import { renderToHtml } from '#rati/ssr/renderToHtml.js';
 
 /*
     Every island is a Suspense boundary React can outline past its chunk budget, which

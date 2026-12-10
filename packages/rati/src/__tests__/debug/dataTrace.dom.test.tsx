@@ -2,12 +2,12 @@ import { describe, test, expect, afterEach, vi } from 'vite-plus/test';
 
 import { act, type FC } from 'react';
 
-import { dataTrace } from '../../debug/index.js';
-import { island } from '../../island/island.js';
-import { useScopeControls, type ScopeControls } from '../../mandala/controls.js';
-import { scope, input } from '../../scope/scope.js';
-import { NotAvailableError } from '../../scope/source.js';
-import { controllableSource, deferred, flush, renderIsland, cleanup } from '../../testing/index.js';
+import { dataTrace } from '#rati/debug/index.js';
+import { island } from '#rati/island/island.js';
+import { useScopeControls, type ScopeControls } from '#rati/mandala/controls.js';
+import { scope, input } from '#rati/scope/scope.js';
+import { NotAvailableError } from '#rati/scope/source.js';
+import { controllableSource, deferred, flush, renderIsland, cleanup } from '#rati/testing/index.js';
 
 /*
     `dataTrace`'s emitted lines: the suite drives the `globalThis.__DEBUG__` flag and captures

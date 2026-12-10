@@ -2,7 +2,7 @@ import { observer } from 'mobx-react-lite';
 
 import { island, scope } from 'rati';
 
-import { CounterStore } from '../stores/CounterStore';
+import { CounterStore } from '#ssr-demo/stores/CounterStore.ts';
 
 // A single class load; the component is an `observer`, so a read of `count` re-renders
 // on mutation.

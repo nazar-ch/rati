@@ -13,11 +13,11 @@ import {
     type RouteTable,
 } from './routerModel.js';
 
-import { createMemoryHistory } from '../../router/history.js';
-import { route, type GenericRouteType, type RouteRedirect } from '../../router/route.js';
-import { RouterOutlet } from '../../router/RouterOutlet.js';
-import { RouterProvider, useRouter } from '../../router/RouterProvider.js';
-import { RouterStore } from '../../router/store.js';
+import { createMemoryHistory } from '#rati/router/history.js';
+import { route, type GenericRouteType, type RouteRedirect } from '#rati/router/route.js';
+import { RouterOutlet } from '#rati/router/RouterOutlet.js';
+import { RouterProvider, useRouter } from '#rati/router/RouterProvider.js';
+import { RouterStore } from '#rati/router/store.js';
 
 /*
     The router fuzz harness: an arbitrary over route TABLES, and the builder turning one into a

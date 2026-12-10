@@ -2,8 +2,8 @@
 
 import { useLayoutEffect, type FC } from 'react';
 
-import { useScopeControls, type ScopeControls } from '../../mandala/controls.js';
-import { controllableSource, type ControllableSource } from '../../testing/index.js';
+import { useScopeControls, type ScopeControls } from '#rati/mandala/controls.js';
+import { controllableSource, type ControllableSource } from '#rati/testing/index.js';
 
 // A hand-driven source keyed into a shared attach/detach log, so a cascade's source swap is
 // observable per generation (attach:s1 / detach:s1 / attach:s2): controllableSource with an

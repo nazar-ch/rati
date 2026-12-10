@@ -1,6 +1,6 @@
 import { describe, test, expect } from 'vite-plus/test';
 
-import { is } from '../../util/utils.js';
+import { is } from '#rati/util/utils.js';
 
 // `is.class` decides whether the resolver constructs a load entry or calls it, and a class
 // invoked without `new` throws, so a wrong answer on a real build is fatal. The shapes below

@@ -4,11 +4,11 @@ import { type FC } from 'react';
 
 import { act, fireEvent } from '@testing-library/react';
 
-import { lazy } from '../../router/lazy.js';
-import { Link } from '../../router/Link.js';
-import { route } from '../../router/route.js';
-import { RouterStore } from '../../router/store.js';
-import { createTestRouter, cleanup } from '../../testing/index.js';
+import { lazy } from '#rati/router/lazy.js';
+import { Link } from '#rati/router/Link.js';
+import { route } from '#rati/router/route.js';
+import { RouterStore } from '#rati/router/store.js';
+import { createTestRouter, cleanup } from '#rati/testing/index.js';
 
 const NoopComponent: FC = () => null;
 

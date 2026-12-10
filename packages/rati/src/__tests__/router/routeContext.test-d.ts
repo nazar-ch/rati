@@ -1,8 +1,8 @@
 import { describe, test, expectTypeOf } from 'vite-plus/test';
 
-import { route } from '../../router/route.js';
-import { useRouteContext } from '../../router/useRouteContext.js';
-import { scope, input, type ScopeComponent } from '../../scope/scope.js';
+import { route } from '#rati/router/route.js';
+import { useRouteContext } from '#rati/router/useRouteContext.js';
+import { scope, input, type ScopeComponent } from '#rati/scope/scope.js';
 
 // Register the route table as an app does, `RatiUserTypes['routes'] = typeof routes`, so
 // `useRouteContext(name)` types itself off it. The augmentation is program-global, so it also
@@ -27,7 +27,7 @@ const typedRoutes = [
     route('/', 'home', () => null),
 ] as const;
 
-declare module '../../router/route' {
+declare module '#rati/router/route.js' {
     interface RatiUserTypes {
         routes: typeof typedRoutes;
     }

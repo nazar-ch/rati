@@ -1,9 +1,9 @@
 import { describe, expectTypeOf, test } from 'vite-plus/test';
 
-import { collection, type Collection } from '../../data/collection.js';
-import { query, type Query, type ReadyQuery } from '../../data/query.js';
-import { scope, type ScopeProps } from '../../scope/scope.js';
-import { type Source } from '../../scope/source.js';
+import { collection, type Collection } from '#rati/data/collection.js';
+import { query, type Query, type ReadyQuery } from '#rati/data/query.js';
+import { scope, type ScopeProps } from '#rati/scope/scope.js';
+import { type Source } from '#rati/scope/source.js';
 
 interface Row {
     id: string;

@@ -7,15 +7,15 @@ import { render, screen, cleanup, act } from '@testing-library/react';
 
 import { probeControls, testSource } from './scopeControlsHarness.js';
 
-import { island } from '../../island/island.js';
-import { createHydrationCollector, HydrationProvider } from '../../mandala/hydration.js';
-import { scope, data, input } from '../../scope/scope.js';
+import { island } from '#rati/island/island.js';
+import { createHydrationCollector, HydrationProvider } from '#rati/mandala/hydration.js';
+import { scope, data, input } from '#rati/scope/scope.js';
 import {
     deferred,
     flush,
     prerenderToString,
     type ControllableSource,
-} from '../../testing/index.js';
+} from '#rati/testing/index.js';
 
 const Loading: FC = () => <div>loading...</div>;
 

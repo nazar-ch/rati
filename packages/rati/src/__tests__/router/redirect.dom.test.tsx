@@ -1,11 +1,11 @@
 import { describe, test, expect, vi, afterEach } from 'vite-plus/test';
 
-import { createMemoryHistory } from '../../router/history.js';
-import { prepareRoute } from '../../router/prepareRoute.js';
-import { route } from '../../router/route.js';
-import type { GenericRouteType } from '../../router/route.js';
-import { RouterStore } from '../../router/store.js';
-import { createTestRouter, cleanup } from '../../testing/index.js';
+import { createMemoryHistory } from '#rati/router/history.js';
+import { prepareRoute } from '#rati/router/prepareRoute.js';
+import { route } from '#rati/router/route.js';
+import type { GenericRouteType } from '#rati/router/route.js';
+import { RouterStore } from '#rati/router/store.js';
+import { createTestRouter, cleanup } from '#rati/testing/index.js';
 
 afterEach(cleanup);
 

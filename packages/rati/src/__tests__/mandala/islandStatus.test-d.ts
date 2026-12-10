@@ -1,8 +1,8 @@
 import { describe, test, expectTypeOf } from 'vite-plus/test';
 
-import { useScopeControls } from '../../mandala/controls.js';
-import type { IslandPhase } from '../../mandala/refresh.js';
-import { scope, input } from '../../scope/scope.js';
+import { useScopeControls } from '#rati/mandala/controls.js';
+import type { IslandPhase } from '#rati/mandala/refresh.js';
+import { scope, input } from '#rati/scope/scope.js';
 
 // The same shape the runtime pins use: two inputs and two loads, so `refresh`'s key union
 // has something to be wrong about.

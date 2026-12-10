@@ -13,6 +13,9 @@
     "sideEffects": false,
     "main": "dist/main.js",
     "types": "dist/main.d.ts",
+    "imports": {
+        "#rati/*": "./src/*"
+    },
     "exports": {
         ".": {
             "rati-dev": "./src/main.ts",

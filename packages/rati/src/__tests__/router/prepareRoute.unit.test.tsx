@@ -1,10 +1,10 @@
 import { describe, test, expect, vi } from 'vite-plus/test';
 
-import { createMemoryHistory } from '../../router/history.js';
-import { lazy } from '../../router/lazy.js';
-import { prepareRoute } from '../../router/prepareRoute.js';
-import { route } from '../../router/route.js';
-import { RouterStore } from '../../router/store.js';
+import { createMemoryHistory } from '#rati/router/history.js';
+import { lazy } from '#rati/router/lazy.js';
+import { prepareRoute } from '#rati/router/prepareRoute.js';
+import { route } from '#rati/router/route.js';
+import { RouterStore } from '#rati/router/store.js';
 
 const NoopComponent = () => null;
 const HomeComponent = () => <div>home</div>;
