@@ -4,7 +4,8 @@
     "extends": "@jnana-app/kit/tsconfig/vitest.json",
     "compilerOptions": {
         // The profile's `lib` is node-side `ESNext` alone; these suites render React into jsdom.
-        // Keep in sync with ../tsconfig.json: `Symbol.dispose` / `Disposable` support.
+        // Keep in sync with packages/rati/src/tsconfig.json: `Symbol.dispose` / `Disposable`
+        // support.
         "lib": ["ESNext", "DOM", "DOM.Iterable"],
         // The profile sets `types: []` for suites that import their runner from `vite-plus/test`;
         // rati's suites use Vitest's ambient globals instead.
