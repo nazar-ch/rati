@@ -4,7 +4,7 @@ Type-checking is **tsc**, and lint/format config lives in the root `vite.config.
 
 ```bash
 vp run rati#build           # vite lib bundle + tsc emits dist/*.d.ts
-verify.ts typecheck         # tsc -b over every program config/tsconfig.programs.json names
+verify.ts typecheck         # tsc -b over every tsconfig.json the working tree holds
 verify.ts test <file|dir>   # Vitest (runtime + *.test-d.ts type tests via the tsc checker)
 verify.ts lint -- <path>    # the type-aware lint over these paths
 verify.ts                   # the gate
