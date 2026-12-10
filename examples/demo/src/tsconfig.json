@@ -1,6 +1,6 @@
 {
     // The app's source, a Vite + React app on the kit's `web` profile. Its vite.config.ts is
-    // ../tsconfig.json's.
+    // examples/demo/tsconfig.json's.
     "extends": "@jnana-app/kit/tsconfig/web.json",
     "compilerOptions": {
         // rati's own export condition, so the example type-checks against the workspace SOURCE

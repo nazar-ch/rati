@@ -1,8 +1,8 @@
 import { describe, test, expect } from 'vite-plus/test';
 
-import { createMemoryHistory } from '../../router/history.js';
-import { route } from '../../router/route.js';
-import { RouterStore } from '../../router/store.js';
+import { createMemoryHistory } from '#rati/router/history.js';
+import { route } from '#rati/router/route.js';
+import { RouterStore } from '#rati/router/store.js';
 
 // Arrival at an entry that already exists, the half of setPath the push-side suites never
 // reach. A memory history owns its stack, so `back`/`forward` restore the entry's own state

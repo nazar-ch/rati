@@ -2,9 +2,9 @@ import { describe, test, expect, afterEach } from 'vite-plus/test';
 
 import { scaledMs } from '@jnana-app/kit/lib/time-scale';
 
-import { island } from '../../island/island.js';
-import { scope, input } from '../../scope/scope.js';
-import { prerenderToString, ssrRender, controllableSource, cleanup } from '../../testing/index.js';
+import { island } from '#rati/island/island.js';
+import { scope, input } from '#rati/scope/scope.js';
+import { prerenderToString, ssrRender, controllableSource, cleanup } from '#rati/testing/index.js';
 
 afterEach(cleanup);
 

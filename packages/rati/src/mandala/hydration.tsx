@@ -2,7 +2,7 @@ import { createContext, useEffect, useMemo, useState, type ReactNode } from 'rea
 
 import { createHydrationClaims } from './hydrationDiagnostics.js';
 
-import type { SourceError } from '../scope/source.js';
+import type { SourceError } from '#rati/scope/source.js';
 
 /*
     SSR data hydration for mandalas: resolved promise values, live-source seeds and

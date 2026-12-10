@@ -8,7 +8,7 @@ import { assertLedgerBounds } from './ledger.js';
 import { allKeys, type DeclaredState, type ReferenceModel, type ScopeSpec } from './model.js';
 import { readContent, readSlot, type BuiltHarness } from './scopeHarness.js';
 
-import { flush } from '../../testing/index.js';
+import { flush } from '#rati/testing/index.js';
 
 /*
     @kit long: 2

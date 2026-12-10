@@ -1,7 +1,7 @@
 import { describe, test, expect, beforeEach } from 'vite-plus/test';
 
-import { route } from '../../router/route.js';
-import { RouterStore } from '../../router/store.js';
+import { route } from '#rati/router/route.js';
+import { RouterStore } from '#rati/router/store.js';
 
 const NoopComponent = () => null;
 

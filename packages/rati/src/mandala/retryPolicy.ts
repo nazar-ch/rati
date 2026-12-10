@@ -3,7 +3,7 @@
     the design is docs/internals.md.
 */
 
-import type { SourceError } from '../scope/source.js';
+import type { SourceError } from '#rati/scope/source.js';
 
 /** The `retry` option's configured form — see {@link MandalaConfig.retry}. */
 export type RetryOptions = {

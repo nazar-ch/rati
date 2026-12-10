@@ -4,19 +4,19 @@ import { createRoot, hydrateRoot, type Root } from 'react-dom/client';
 
 import { act } from '@testing-library/react';
 
-import { HeadProvider } from '../../head/HeadProvider.js';
-import { Meta } from '../../head/Meta.js';
-import { createHeadStore, type HeadStore } from '../../head/store.js';
-import { Title } from '../../head/Title.js';
-import { island } from '../../island/island.js';
-import type { Hydration } from '../../mandala/hydration.js';
-import { createHydrationCollector, HydrationProvider } from '../../mandala/hydration.js';
-import { scope } from '../../scope/scope.js';
-import { createRequestHandler } from '../../server/requestHandler.js';
-import { headTags } from '../../ssr/headTags.js';
-import { isWholeDocument, spliceDocument } from '../../ssr/html.js';
-import { HYDRATION_SCRIPT_ID, readHydration, serializeHydration } from '../../ssr/payload.js';
-import { renderToHtml } from '../../ssr/renderToHtml.js';
+import { HeadProvider } from '#rati/head/HeadProvider.js';
+import { Meta } from '#rati/head/Meta.js';
+import { createHeadStore, type HeadStore } from '#rati/head/store.js';
+import { Title } from '#rati/head/Title.js';
+import { island } from '#rati/island/island.js';
+import type { Hydration } from '#rati/mandala/hydration.js';
+import { createHydrationCollector, HydrationProvider } from '#rati/mandala/hydration.js';
+import { scope } from '#rati/scope/scope.js';
+import { createRequestHandler } from '#rati/server/requestHandler.js';
+import { headTags } from '#rati/ssr/headTags.js';
+import { isWholeDocument, spliceDocument } from '#rati/ssr/html.js';
+import { HYDRATION_SCRIPT_ID, readHydration, serializeHydration } from '#rati/ssr/payload.js';
+import { renderToHtml } from '#rati/ssr/renderToHtml.js';
 
 /*
     @kit long: 2

@@ -1,4 +1,4 @@
-import { asSourceError, type SourceError } from '../scope/source.js';
+import { asSourceError, type SourceError } from '#rati/scope/source.js';
 
 /*
     `ssrErrors: 'dehydrate'` — the server's half: the Step waits on a rejection-proof twin,

@@ -1,4 +1,4 @@
-import type { Source } from '../scope/source.js';
+import type { Source } from '#rati/scope/source.js';
 
 /**
  * Wraps an SSR-marked source's first settle into a promise, so the server resolves it

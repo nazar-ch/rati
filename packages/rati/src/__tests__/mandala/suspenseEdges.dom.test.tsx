@@ -2,8 +2,8 @@ import { describe, test, expect, afterEach, vi } from 'vite-plus/test';
 
 import { act, useSyncExternalStore, type FC } from 'react';
 
-import { scope, hook } from '../../scope/scope.js';
-import { controllableSource, deferred, flush, renderIsland, cleanup } from '../../testing/index.js';
+import { scope, hook } from '#rati/scope/scope.js';
+import { controllableSource, deferred, flush, renderIsland, cleanup } from '#rati/testing/index.js';
 
 /*
     @kit long: 2

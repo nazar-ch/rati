@@ -1,6 +1,6 @@
 import { island, scope } from 'rati';
 
-import { clockSource } from '../sources/clock';
+import { clockSource } from '#ssr-demo/sources/clock.ts';
 
 // A source-backed scope. `time` unwraps the Source<string> to its ready value.
 const clockScope = scope().load({ time: () => clockSource() });

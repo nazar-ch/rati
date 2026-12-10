@@ -4,12 +4,12 @@ import { StrictMode, type FC } from 'react';
 
 import { act, render, screen, cleanup } from '@testing-library/react';
 
-import { createBrowserHistory } from '../../router/history.js';
-import { Navigate } from '../../router/Navigate.js';
-import { route } from '../../router/route.js';
-import { RouterOutlet } from '../../router/RouterOutlet.js';
-import { RouterProvider } from '../../router/RouterProvider.js';
-import { RouterStore } from '../../router/store.js';
+import { createBrowserHistory } from '#rati/router/history.js';
+import { Navigate } from '#rati/router/Navigate.js';
+import { route } from '#rati/router/route.js';
+import { RouterOutlet } from '#rati/router/RouterOutlet.js';
+import { RouterProvider } from '#rati/router/RouterProvider.js';
+import { RouterStore } from '#rati/router/store.js';
 
 const Home: FC = () => <Navigate to="/dashboard" />;
 const Dashboard: FC = () => <div data-testid="dashboard">dashboard</div>;

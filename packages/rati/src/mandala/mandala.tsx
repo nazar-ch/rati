@@ -21,10 +21,10 @@ import { buildTree, flattenLevels, type Bucket, type Shared } from './resolver.j
 import { RetryPolicy, resolveRetry, type RetryOption, type RetrySettings } from './retryPolicy.js';
 import { createRejectionGuard } from './ssrErrors.js';
 
-import type { Scope, ScopeInputs, ScopeProps } from '../scope/scope.js';
-import type { SourceError } from '../scope/source.js';
-import { startDataTrace, type DataTrace, type DataTraceCause } from '../util/dataTrace.js';
-import { deepEqual } from '../util/utils.js';
+import type { Scope, ScopeInputs, ScopeProps } from '#rati/scope/scope.js';
+import type { SourceError } from '#rati/scope/source.js';
+import { startDataTrace, type DataTrace, type DataTraceCause } from '#rati/util/dataTrace.js';
+import { deepEqual } from '#rati/util/utils.js';
 
 /*
     The mandala — the one engine under `island()` and `route()`, internal by name: callers see

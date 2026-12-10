@@ -1,8 +1,8 @@
 import { describe, test, expectTypeOf } from 'vite-plus/test';
 
-import { useOptionalScope, useScope } from '../../mandala/channel.js';
-import { scope, input, hook, type ScopeInputs, type ScopeProps } from '../../scope/scope.js';
-import { type Source } from '../../scope/source.js';
+import { useOptionalScope, useScope } from '#rati/mandala/channel.js';
+import { scope, input, hook, type ScopeInputs, type ScopeProps } from '#rati/scope/scope.js';
+import { type Source } from '#rati/scope/source.js';
 
 class TitleStore {
     constructor(_params: { id: string }) {}

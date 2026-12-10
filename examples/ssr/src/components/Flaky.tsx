@@ -1,6 +1,6 @@
 import { island, scope } from 'rati';
 
-import { flakyService } from '../sources/flaky';
+import { flakyService } from '#ssr-demo/sources/flaky.ts';
 
 const flakyScope = scope().load({ status: () => flakyService() });
 

@@ -1,4 +1,4 @@
-import { deferred } from '../deferred.js';
+import { deferred } from '#rati/testing/deferred.js';
 
 /*
     The `rati/data` half of the hand-drive kit: a producer whose every call the test settles,

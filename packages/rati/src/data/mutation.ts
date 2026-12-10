@@ -1,6 +1,6 @@
 import { observable, runInAction } from 'mobx';
 
-import { toSourceError, type SourceError } from '../scope/source.js';
+import { toSourceError, type SourceError } from '#rati/scope/source.js';
 
 /*
     @kit long: 2

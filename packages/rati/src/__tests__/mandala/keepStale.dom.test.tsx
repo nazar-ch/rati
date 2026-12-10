@@ -1,8 +1,8 @@
 import { describe, test, expect, afterEach } from 'vite-plus/test';
 
-import { island } from '../../island/island.js';
-import { useScope } from '../../mandala/channel.js';
-import { scope, input } from '../../scope/scope.js';
+import { island } from '#rati/island/island.js';
+import { useScope } from '#rati/mandala/channel.js';
+import { scope, input } from '#rati/scope/scope.js';
 import {
     controllableSource,
     deferred,
@@ -10,7 +10,7 @@ import {
     renderIsland,
     ssrRender,
     cleanup,
-} from '../../testing/index.js';
+} from '#rati/testing/index.js';
 
 afterEach(cleanup);
 

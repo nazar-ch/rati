@@ -1,6 +1,6 @@
-import type { HydrationData, HydrationErrors } from '../mandala/hydration.js';
-import type { RouterHydratedState } from '../router/store.js';
-import { deepEqual } from '../util/utils.js';
+import type { HydrationData, HydrationErrors } from '#rati/mandala/hydration.js';
+import type { RouterHydratedState } from '#rati/router/store.js';
+import { deepEqual } from '#rati/util/utils.js';
 
 /*
     The hydration payload: one versioned state object in an INERT JSON script tag — no CSP nonce,

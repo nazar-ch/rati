@@ -9,9 +9,9 @@ export {
     type HydrationData,
     type HydrationError,
     type HydrationErrors,
-} from '../mandala/hydration.js';
+} from '#rati/mandala/hydration.js';
 
-export { prepareRoute, type PreparedRoute } from '../router/prepareRoute.js';
+export { prepareRoute, type PreparedRoute } from '#rati/router/prepareRoute.js';
 
 export { headTags } from './headTags.js';
 

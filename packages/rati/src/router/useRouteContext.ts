@@ -6,7 +6,7 @@ import type {
 } from './route.js';
 import { useRouterStore } from './RouterProvider.js';
 
-import { useScopeRead } from '../mandala/channel.js';
+import { useScopeRead } from '#rati/mandala/channel.js';
 
 // Context-bearing route names off `RatiUserTypes['routes']`, the source `Link`'s `to` reads.
 // Without an augmentation, as in rati's own tests, the hook stays usable and returns `unknown`.

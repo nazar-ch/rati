@@ -4,7 +4,7 @@ import { itemMap, type ItemMapOptions } from './itemMap.js';
 import { createQuery, instanceSource, type Query } from './query.js';
 import { readOutsideReaction } from './readOutsideReaction.js';
 
-import { type Source } from '../scope/source.js';
+import { type Source } from '#rati/scope/source.js';
 
 /*
     @kit long: 2

@@ -4,9 +4,9 @@ import { autorun } from 'mobx';
 
 import { strictReadWarnings } from './strictReadWarnings.js';
 
-import { keyed } from '../../data/keyed.js';
-import { mutation } from '../../data/mutation.js';
-import { query } from '../../data/query.js';
+import { keyed } from '#rati/data/keyed.js';
+import { mutation } from '#rati/data/mutation.js';
+import { query } from '#rati/data/query.js';
 
 describe('get-or-create', () => {
     test('the same key returns the same instance; the factory runs once per key', () => {

@@ -2,9 +2,9 @@ import { describe, test, expect, afterEach, beforeEach, vi } from 'vite-plus/tes
 
 import { act, type FC } from 'react';
 
-import { route } from '../../router/route.js';
-import { scope, input, type ScopeComponent } from '../../scope/scope.js';
-import { createTestRouter, deferred, flush, cleanup } from '../../testing/index.js';
+import { route } from '#rati/router/route.js';
+import { scope, input, type ScopeComponent } from '#rati/scope/scope.js';
+import { createTestRouter, deferred, flush, cleanup } from '#rati/testing/index.js';
 
 afterEach(cleanup);
 

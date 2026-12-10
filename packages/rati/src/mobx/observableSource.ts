@@ -1,6 +1,6 @@
 import { _allowStateReadsEnd, _allowStateReadsStart, reaction } from 'mobx';
 
-import { SourceSymbol, type Source, type SourceSSR, type SourceState } from '../scope/source.js';
+import { SourceSymbol, type Source, type SourceSSR, type SourceState } from '#rati/scope/source.js';
 
 /**
  * Adapts a MobX observable derivation to a rati `Source`. `getSnapshot` returns the same

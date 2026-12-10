@@ -4,7 +4,7 @@ import { observable, runInAction } from 'mobx';
 
 import { strictReadWarnings } from './strictReadWarnings.js';
 
-import { pagedCollection } from '../../data/pagedCollection.js';
+import { pagedCollection } from '#rati/data/pagedCollection.js';
 
 interface Row {
     id: string;

@@ -2,10 +2,10 @@ import { describe, test, expect, afterEach, vi } from 'vite-plus/test';
 
 import { act } from 'react';
 
-import { island } from '../../island/island.js';
-import { scope, input } from '../../scope/scope.js';
-import type { SourceError } from '../../scope/source.js';
-import { controllableSource, prerenderToString, ssrRender, cleanup } from '../../testing/index.js';
+import { island } from '#rati/island/island.js';
+import { scope, input } from '#rati/scope/scope.js';
+import type { SourceError } from '#rati/scope/source.js';
+import { controllableSource, prerenderToString, ssrRender, cleanup } from '#rati/testing/index.js';
 
 afterEach(cleanup);
 

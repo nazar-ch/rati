@@ -2,7 +2,7 @@ import { type ItemMapOptions } from './itemMap.js';
 import { createQuery, instanceSource, type QueryOptions, type QueryPhase } from './query.js';
 import { reconciled } from './reconciled.js';
 
-import { type Source, type SourceError } from '../scope/source.js';
+import { type Source, type SourceError } from '#rati/scope/source.js';
 
 /*
     @kit long: 2

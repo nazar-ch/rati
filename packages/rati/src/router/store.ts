@@ -5,7 +5,7 @@ import { PARAM_RE, type GenericRouteType, type NameToRoute, type RouteRedirect }
 import type { ActiveRouteOf, NavigateOptions, Router } from './router.js';
 import { installScrollRestoration, type ScrollRestorationOptions } from './scrollRestoration.js';
 
-import { navTrace } from '../util/navTrace.js';
+import { navTrace } from '#rati/util/navTrace.js';
 
 // Redirect chains longer than this are treated as a cycle (see setPath).
 const MAX_REDIRECT_DEPTH = 10;

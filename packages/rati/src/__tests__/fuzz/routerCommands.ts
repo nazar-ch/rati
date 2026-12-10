@@ -15,7 +15,7 @@ import {
 } from './routerHarness.js';
 import type { RouterModel, RouteTable, Step } from './routerModel.js';
 
-import { flush } from '../../testing/index.js';
+import { flush } from '#rati/testing/index.js';
 
 /*
     @kit long: 2

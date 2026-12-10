@@ -1,7 +1,7 @@
 import { Link, Meta, Title, useScopeControls, type SourceError } from 'rati';
 
-import type { Product, Review } from '../data';
-import { productScope } from '../scopes';
+import type { Product, Review } from '#ssr-demo/data.ts';
+import { productScope } from '#ssr-demo/scopes.ts';
 
 // The resolved shape of `productScope` (scopes.ts), which `route` checks this component
 // against structurally.

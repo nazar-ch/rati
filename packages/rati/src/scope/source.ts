@@ -1,4 +1,4 @@
-import { is } from '../util/utils.js';
+import { is } from '#rati/util/utils.js';
 
 /*
     Sources: the live `pending | ready | error` state machine an island observes, aggregating

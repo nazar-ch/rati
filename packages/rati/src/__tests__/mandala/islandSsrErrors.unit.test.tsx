@@ -1,9 +1,9 @@
 import { describe, test, expect } from 'vite-plus/test';
 
-import { island } from '../../island/island.js';
-import { scope, input } from '../../scope/scope.js';
-import { NotAvailableError } from '../../scope/source.js';
-import { deferred, ssrRender } from '../../testing/index.js';
+import { island } from '#rati/island/island.js';
+import { scope, input } from '#rati/scope/scope.js';
+import { NotAvailableError } from '#rati/scope/source.js';
+import { deferred, ssrRender } from '#rati/testing/index.js';
 
 /*
     What a rejecting promise load does under a collected server render, pinned by experiment:

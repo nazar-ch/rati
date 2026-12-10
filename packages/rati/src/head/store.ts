@@ -1,4 +1,4 @@
-import { deepEqual } from '../util/utils.js';
+import { deepEqual } from '#rati/util/utils.js';
 
 /*
     Document-head management: the store. Its mechanism — render-phase registration,

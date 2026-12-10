@@ -1,6 +1,6 @@
 import { describe, test, expectTypeOf } from 'vite-plus/test';
 
-import type { SourceError, SourceErrorCode } from '../../scope/source.js';
+import type { SourceError, SourceErrorCode } from '#rati/scope/source.js';
 
 /*
     The `code` vocabulary is an OPEN set: the blessed values for completion, `(string & {})` for

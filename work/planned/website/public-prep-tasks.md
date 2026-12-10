@@ -33,7 +33,7 @@ All grounded in work/archive/directions-2026-07/ssr-nazar-patterns.md; mutually 
 
 ## Batch C — website foundation
 
-- **SITE-1 — Workspace scaffold.** `website/` yarn workspace (name `website`) consuming rati via `rati-dev`; `vp` scripts (`dev`, `build`, `lint` green), its programs in config/tsconfig.programs.json; routes table + app setup per the redesigned stores surface; placeholder pages for the full site map in website-plan.md §4. Depends on: prerequisite (app wiring), nothing else.
+- **SITE-1 — Workspace scaffold.** `website/` yarn workspace (name `website`) consuming rati via `rati-dev`; `vp` scripts (`dev`, `build`, `lint` green); routes table + app setup per the redesigned stores surface; placeholder pages for the full site map in website-plan.md §4. Depends on: prerequisite (app wiring), nothing else.
 - **SITE-2 — Data layer + network panel.** The bundled Swiss-network dataset with now-relative schedule generation; the simulated API client; `NetworkConditionsStore` (latency, jitter, failure modes incl. `not-available`); the docked panel component with replay/reset. Spec: website-plan.md §3. Depends on: SITE-1.
 - **SITE-3 — SSR server.** Node server on the nazar.ch pattern (dev: Vite middleware; prod: static + rendered), using CORE-1/2/3 helpers (fall back to the nazar pattern inline if a helper hasn't landed, with a TODO). Titles via CORE-4 when available. Depends on: SITE-1; ideally after CORE-1..3.
 - **SITE-4 — Design foundation.** Palette (parrot green/teal + warm accent), layout shell, nav, footer (name-story line), and the **split-flap board component** (the signature visual — animated flips on value change, reusable at hero and board sizes). Depends on: SITE-1.

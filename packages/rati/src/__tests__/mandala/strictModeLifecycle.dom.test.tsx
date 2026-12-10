@@ -6,9 +6,9 @@ import { render, screen, cleanup, act } from '@testing-library/react';
 
 import { probeControls } from './scopeControlsHarness.js';
 
-import { island } from '../../island/island.js';
-import { scope } from '../../scope/scope.js';
-import { controllableSource, type ControllableSource } from '../../testing/index.js';
+import { island } from '#rati/island/island.js';
+import { scope } from '#rati/scope/scope.js';
+import { controllableSource, type ControllableSource } from '#rati/testing/index.js';
 
 /*
     @kit long: 2

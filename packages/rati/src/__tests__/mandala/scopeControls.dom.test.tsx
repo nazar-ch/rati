@@ -6,9 +6,9 @@ import { render, screen, cleanup, act } from '@testing-library/react';
 
 import { probeControls, testSource } from './scopeControlsHarness.js';
 
-import { island } from '../../island/island.js';
-import { scope, data } from '../../scope/scope.js';
-import { deferred, type ControllableSource } from '../../testing/index.js';
+import { island } from '#rati/island/island.js';
+import { scope, data } from '#rati/scope/scope.js';
+import { deferred, type ControllableSource } from '#rati/testing/index.js';
 
 const Loading: FC = () => <div>loading...</div>;
 

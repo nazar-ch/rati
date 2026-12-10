@@ -2,7 +2,7 @@ import { observable, runInAction } from 'mobx';
 
 import { FieldExternalErrors, type Field, type FieldInternal } from './field.js';
 
-import { toSourceError, type SourceError } from '../scope/source.js';
+import { toSourceError, type SourceError } from '#rati/scope/source.js';
 
 /*
     @kit long: 2

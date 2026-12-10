@@ -12,9 +12,12 @@
         "types": ["vite-plus/client", "node"],
         // React components live in this program; the platform-neutral profile carries no JSX.
         "jsx": "react-jsx",
+        // `#rati/*` resolves to src/ under `rati-dev`; without it, the `types` arm type-checks
+        // this program against stale dist/ declarations.
+        "customConditions": ["rati-dev"],
         // Not in the profile, and load-bearing here: rati's `.js` is emitted by vite and its
-        // `.d.ts` by ../tsconfig.build.json, two compilers that must agree on what an import erases
-        // to. `import type` saying so verbatim is what makes them agree.
+        // `.d.ts` by packages/rati/tsconfig.build.json, two compilers that must agree on what an
+        // import erases to. `import type` saying so verbatim is what makes them agree.
         "verbatimModuleSyntax": true
     },
     // The test tree is its own program, __tests__/tsconfig.json.

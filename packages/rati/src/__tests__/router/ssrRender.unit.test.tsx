@@ -2,17 +2,17 @@ import { describe, test, expect } from 'vite-plus/test';
 
 import { renderToString } from 'react-dom/server';
 
-import { createMemoryHistory } from '../../router/history.js';
-import { prepareRoute } from '../../router/prepareRoute.js';
-import { route, type GenericRouteType } from '../../router/route.js';
-import { RouterOutlet } from '../../router/RouterOutlet.js';
-import { RouterProvider } from '../../router/RouterProvider.js';
-import { RouterStore } from '../../router/store.js';
-import { scope, type ScopeComponent } from '../../scope/scope.js';
+import { createMemoryHistory } from '#rati/router/history.js';
+import { prepareRoute } from '#rati/router/prepareRoute.js';
+import { route, type GenericRouteType } from '#rati/router/route.js';
+import { RouterOutlet } from '#rati/router/RouterOutlet.js';
+import { RouterProvider } from '#rati/router/RouterProvider.js';
+import { RouterStore } from '#rati/router/store.js';
+import { scope, type ScopeComponent } from '#rati/scope/scope.js';
 // The island route below resolves its scope through `react-dom/static` `prerender`
 // (renderToString, which the contrast tests use, does not await Suspense) — the drain loop
 // is rati/testing's `prerenderToString`.
-import { prerenderToString } from '../../testing/index.js';
+import { prerenderToString } from '#rati/testing/index.js';
 
 function Home() {
     return <div data-testid="home">welcome home</div>;

@@ -45,7 +45,9 @@ export default defineConfig({
                   }
                 : {},
             external: (id) => {
-                if (id.startsWith('.') || id.startsWith('/')) return false;
+                // `#rati/*` is this package's own source, bundled like a relative import.
+                if (id.startsWith('.') || id.startsWith('/') || id.startsWith('#rati/'))
+                    return false;
                 if (bundleWhitelist.some((pkg) => id === pkg || id.startsWith(pkg + '/'))) {
                     return false;
                 }

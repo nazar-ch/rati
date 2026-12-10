@@ -10,7 +10,7 @@ import {
     type HydrationData,
     type HydrationError,
     type HydrationErrors,
-} from '../mandala/hydration.js';
+} from '#rati/mandala/hydration.js';
 
 /*
     The SSR round-trip kit: does a page hydrate from the server's data without re-running its

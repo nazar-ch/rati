@@ -14,10 +14,10 @@ import {
     type ScopeSpec,
 } from './model.js';
 
-import { island } from '../../island/island.js';
-import { useScopeControls, type ScopeControls } from '../../mandala/controls.js';
-import { scope, input, type Scope } from '../../scope/scope.js';
-import { controllableSource, type ControllableSource } from '../../testing/index.js';
+import { island } from '#rati/island/island.js';
+import { useScopeControls, type ScopeControls } from '#rati/mandala/controls.js';
+import { scope, input, type Scope } from '#rati/scope/scope.js';
+import { controllableSource, type ControllableSource } from '#rati/testing/index.js';
 
 /*
     The generated-scope harness: an arbitrary over scope SPECS and a builder turning one into an

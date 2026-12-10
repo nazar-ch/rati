@@ -1,4 +1,4 @@
-import { navTrace } from '../util/navTrace.js';
+import { navTrace } from '#rati/util/navTrace.js';
 
 export type Action = 'PUSH' | 'REPLACE' | 'POP';
 

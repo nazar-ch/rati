@@ -1,16 +1,16 @@
 import { describe, test, expect } from 'vite-plus/test';
 
-import { HeadProvider } from '../../head/HeadProvider.js';
-import { createHeadStore } from '../../head/store.js';
-import { Title } from '../../head/Title.js';
-import { HydrationProvider } from '../../mandala/hydration.js';
-import { route, type GenericRouteType } from '../../router/route.js';
-import { RouterOutlet } from '../../router/RouterOutlet.js';
-import { RouterProvider } from '../../router/RouterProvider.js';
-import { RouterStore } from '../../router/store.js';
-import { scope, input } from '../../scope/scope.js';
-import { NotAvailableError } from '../../scope/source.js';
-import { renderApp, type RenderAppSetup } from '../../ssr/renderApp.js';
+import { HeadProvider } from '#rati/head/HeadProvider.js';
+import { createHeadStore } from '#rati/head/store.js';
+import { Title } from '#rati/head/Title.js';
+import { HydrationProvider } from '#rati/mandala/hydration.js';
+import { route, type GenericRouteType } from '#rati/router/route.js';
+import { RouterOutlet } from '#rati/router/RouterOutlet.js';
+import { RouterProvider } from '#rati/router/RouterProvider.js';
+import { RouterStore } from '#rati/router/store.js';
+import { scope, input } from '#rati/scope/scope.js';
+import { NotAvailableError } from '#rati/scope/source.js';
+import { renderApp, type RenderAppSetup } from '#rati/ssr/renderApp.js';
 
 const postScope = scope({ slug: input<string>() }).load({
     post: async ({ slug }) => {

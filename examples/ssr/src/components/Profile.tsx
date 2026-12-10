@@ -1,6 +1,6 @@
 import { Link, useRouteContext } from 'rati';
 
-import type { Profile } from '../data';
+import type { Profile } from '#ssr-demo/data.ts';
 
 // Matches the resolved shape of `profileScope` (routes.tsx).
 interface ProfilePageProps {

@@ -109,6 +109,6 @@ export { Meta, type MetaProps } from './head/Meta.js';
 export { useRouteContext } from './router/useRouteContext.js';
 
 if (import.meta.env.DEV) {
-    const pkg = await import('../package.json');
+    const pkg = await import('rati/package.json');
     console.log(`*********************** 🦜 rati @${pkg.version} LOCAL ***********************`);
 }
