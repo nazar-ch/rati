@@ -5,8 +5,8 @@ import {
     spliceDocument,
     type Assembler,
     type Placeholders,
-} from '../ssr/html.js';
-import type { RenderAppResult, RenderAssets } from '../ssr/renderApp.js';
+} from '#rati/ssr/html.js';
+import type { RenderAppResult, RenderAssets } from '#rati/ssr/renderApp.js';
 
 /*
     The production request handler: `render`'s result kinds become HTTP. Fetch is the whole

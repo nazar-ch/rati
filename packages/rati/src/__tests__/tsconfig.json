@@ -10,7 +10,10 @@
         // The profile sets `types: []` for suites that import their runner from `vite-plus/test`;
         // rati's suites use Vitest's ambient globals instead.
         "types": ["vitest/globals"],
-        "jsx": "react-jsx"
+        "jsx": "react-jsx",
+        // `#rati/*` resolves to src/ under `rati-dev`; without it, the `types` arm type-checks
+        // this program against stale dist/ declarations.
+        "customConditions": ["rati-dev"]
     },
     "include": ["."]
 }

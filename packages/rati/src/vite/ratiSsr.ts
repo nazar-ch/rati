@@ -14,8 +14,8 @@ import {
     type Assembler,
     type Placeholders,
     type RenderedParts,
-} from '../ssr/html.js';
-import type { RenderAppResult } from '../ssr/renderApp.js';
+} from '#rati/ssr/html.js';
+import type { RenderAppResult } from '#rati/ssr/renderApp.js';
 
 /*
     `rati/vite`: `vite dev` serves the app through a catch-all HTML middleware inside Vite's own

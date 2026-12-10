@@ -34,8 +34,8 @@ import {
     type LoadContext,
     type Scope,
     type ScopeProvideDef,
-} from '../scope/scope.js';
-import { asSourceError, isSource, type SourceError, type SourceState } from '../scope/source.js';
+} from '#rati/scope/scope.js';
+import { asSourceError, isSource, type SourceError, type SourceState } from '#rati/scope/source.js';
 import {
     errorLabel,
     traceCellPromise,
@@ -44,9 +44,9 @@ import {
     traceLevelStart,
     traceResolved,
     type DataTrace,
-} from '../util/dataTrace.js';
-import { navTrace, navTraceEnabled } from '../util/navTrace.js';
-import { is, deepEqual } from '../util/utils.js';
+} from '#rati/util/dataTrace.js';
+import { navTrace, navTraceEnabled } from '#rati/util/navTrace.js';
+import { is, deepEqual } from '#rati/util/utils.js';
 
 /*
     The mandala's resolution mechanics: a scope's levels compile into nested `Step` components,

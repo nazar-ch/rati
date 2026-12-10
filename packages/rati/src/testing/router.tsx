@@ -2,11 +2,11 @@ import { act, type ComponentType, type ReactNode } from 'react';
 
 import { mountTree, visibleText, type MountedTree } from './dom.js';
 
-import { createMemoryHistory, type History } from '../router/history.js';
-import type { GenericRouteType } from '../router/route.js';
-import { RouterOutlet } from '../router/RouterOutlet.js';
-import { RouterProvider } from '../router/RouterProvider.js';
-import { RouterStore, type RouterHydratedState } from '../router/store.js';
+import { createMemoryHistory, type History } from '#rati/router/history.js';
+import type { GenericRouteType } from '#rati/router/route.js';
+import { RouterOutlet } from '#rati/router/RouterOutlet.js';
+import { RouterProvider } from '#rati/router/RouterProvider.js';
+import { RouterStore, type RouterHydratedState } from '#rati/router/store.js';
 
 /*
     createTestRouter — memory history, router and RouterProvider wiring, rendered and disposed,

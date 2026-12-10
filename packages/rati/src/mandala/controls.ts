@@ -3,7 +3,7 @@ import { createContext, useContext, useSyncExternalStore, type Context } from 'r
 import { describeScope } from './channel.js';
 import type { IslandPhase, IslandStatus, RefreshController } from './refresh.js';
 
-import type { Scope, ScopeLoadKeys } from '../scope/scope.js';
+import type { Scope, ScopeLoadKeys } from '#rati/scope/scope.js';
 
 /*
     The controls channel behind `useScopeControls`: beside the value channel (channel.ts),

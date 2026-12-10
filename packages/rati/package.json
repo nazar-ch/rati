@@ -14,7 +14,11 @@
     "main": "dist/main.js",
     "types": "dist/main.d.ts",
     "imports": {
-        "#rati/*": "./src/*"
+        "#rati/*": {
+            "rati-dev": "./src/*",
+            "types": "./dist/*",
+            "default": "./src/*"
+        }
     },
     "exports": {
         ".": {

@@ -4,7 +4,7 @@ import type { Simplify } from 'type-fest';
 
 import type { Source } from './source.js';
 
-import type { ExcludeNever } from '../types/generic.js';
+import type { ExcludeNever } from '#rati/types/generic.js';
 
 export const ScopeSymbol = Symbol();
 

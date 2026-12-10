@@ -1,4 +1,4 @@
-import { SourceSymbol, type Source, type SourceError, type SourceSSR } from '../scope/source.js';
+import { SourceSymbol, type Source, type SourceError, type SourceSSR } from '#rati/scope/source.js';
 
 /*
     A real `Source` a test drives by hand: `island()` attaches, subscribes and re-renders on it

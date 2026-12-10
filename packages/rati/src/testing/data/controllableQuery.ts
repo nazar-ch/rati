@@ -1,6 +1,6 @@
 import { controllableProducer, type ControllableProducer } from './controllableProducer.js';
 
-import { query, type Query, type QueryOptions } from '../../data/query.js';
+import { query, type Query, type QueryOptions } from '#rati/data/query.js';
 
 /*
     `controllableQuery` — a REAL `query` whose producer the test settles by hand, its control

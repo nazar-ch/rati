@@ -1,7 +1,7 @@
 import { createContext, useContext, type Context } from 'react';
 
-import type { Scope, ScopeProvidesOf } from '../scope/scope.js';
-import { is } from '../util/utils.js';
+import type { Scope, ScopeProvidesOf } from '#rati/scope/scope.js';
+import { is } from '#rati/util/utils.js';
 
 // One value channel per scope, so a descendant imports a data module, never the component;
 // mandalas from one scope share it, and the nearest wins. The sentinel tells "no provider

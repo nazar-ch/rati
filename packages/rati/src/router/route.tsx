@@ -1,9 +1,9 @@
 import type { ComponentType, ReactNode } from 'react';
 
-import { createMandala, type MandalaConfig } from '../mandala/mandala.js';
-import type { RetryOption } from '../mandala/retryPolicy.js';
-import type { Scope, ScopeComponent, ScopeProvidesOf } from '../scope/scope.js';
-import type { TupleToUnion } from '../types/generic.js';
+import { createMandala, type MandalaConfig } from '#rati/mandala/mandala.js';
+import type { RetryOption } from '#rati/mandala/retryPolicy.js';
+import type { Scope, ScopeComponent, ScopeProvidesOf } from '#rati/scope/scope.js';
+import type { TupleToUnion } from '#rati/types/generic.js';
 
 // Sources:
 // https://twitter.com/danvdk/status/1301707026507198464

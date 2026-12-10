@@ -2,8 +2,8 @@ import { observable, Reaction, runInAction } from 'mobx';
 
 import { readOutsideReaction } from './readOutsideReaction.js';
 
-import { observableSource } from '../mobx/observableSource.js';
-import { toSourceError, type Source, type SourceError } from '../scope/source.js';
+import { observableSource } from '#rati/mobx/observableSource.js';
+import { toSourceError, type Source, type SourceError } from '#rati/scope/source.js';
 
 /*
     `query` — the refreshable unit: one async producer, one current value, honest phases. The

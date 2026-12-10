@@ -8,9 +8,9 @@ import {
 
 import { mountTree, type MountedTree } from './dom.js';
 
-import { island, type IslandComponent, type IslandConfig } from '../island/island.js';
-import { useScopeControls, type ScopeControls } from '../mandala/controls.js';
-import type { Scope, ScopeInputs, ScopeProps } from '../scope/scope.js';
+import { island, type IslandComponent, type IslandConfig } from '#rati/island/island.js';
+import { useScopeControls, type ScopeControls } from '#rati/mandala/controls.js';
+import type { Scope, ScopeInputs, ScopeProps } from '#rati/scope/scope.js';
 
 /*
     @kit long: 2

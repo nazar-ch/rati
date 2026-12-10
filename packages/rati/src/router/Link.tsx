@@ -4,7 +4,7 @@ import { type NameToRoute, type GenericRouteType, type UserRoutes } from './rout
 import { useRouterStore } from './RouterProvider.js';
 import { type RouterStore } from './store.js';
 
-import { navTraceStart } from '../util/navTrace.js';
+import { navTraceStart } from '#rati/util/navTrace.js';
 
 type GenericAnchorProps = Omit<
     React.DetailedHTMLProps<React.AnchorHTMLAttributes<HTMLAnchorElement>, HTMLAnchorElement>,
