@@ -71,6 +71,6 @@
 
     "containerDeclarations": {
         "state": "off",
-        "reason": "rati holds no map, so `packages/`, the one container the rule finds, has no declaration; a consumer's high level is drawn after the kit's (kit◊SYS-98#13), and the session that draws rati's, which no record holds yet, declares its containers and deletes the key",
+        "reason": "rati holds no map, so `packages/`, the one container the rule finds, has no declaration; a consumer's high level is drawn after the kit's (kit◊SYS-98#13), and the stand-down ends when rati's own map declares it",
     },
 }
