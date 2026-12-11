@@ -310,9 +310,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@jnana-app/kit@https://packages.r2.jnana.app/jnana-app-kit/jnana-app-kit-0.0.64-9781e7d70481608c296ce61a34eb7146.tgz":
-  version: 0.0.64
-  resolution: "@jnana-app/kit@https://packages.r2.jnana.app/jnana-app-kit/jnana-app-kit-0.0.64-9781e7d70481608c296ce61a34eb7146.tgz"
+"@jnana-app/kit@https://packages.r2.jnana.app/jnana-app-kit/jnana-app-kit-0.0.65-e3c69e137074788841332a8d0794aeb0.tgz":
+  version: 0.0.65
+  resolution: "@jnana-app/kit@https://packages.r2.jnana.app/jnana-app-kit/jnana-app-kit-0.0.65-e3c69e137074788841332a8d0794aeb0.tgz"
   dependencies:
     "@tsconfig/node26": "npm:^26.0.0"
     "@tsconfig/strictest": "npm:^2.0.8"
@@ -326,7 +326,7 @@ __metadata:
       optional: true
     jsdom:
       optional: true
-  checksum: 10/35cf112f3902cd2ad2e9c1e96176aede3140f26b184fe31452c9a47f37fa967fb078ea5396eb4fc58b84290fa6884a012cd01510b3e546ada95e1aa728f652dc
+  checksum: 10/e87909751711eda67c17d7059f2a693b87d812ce2620b30627dd771ae7b1c45572b42294b129c7fc119745f2f30009b42e732f11799085448601b6b9ed07e661
   languageName: node
   linkType: hard
 
