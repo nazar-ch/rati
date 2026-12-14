@@ -29,4 +29,12 @@ route(path, name, component, { scope, … })           →  the same, on a URL
 useScope(scope)                                       →  read what it provides, below
 ```
 
-Design intent (the "why"): the author dislikes hook-style data loading (react-query/SWR) that makes components manage loading states and re-declare types. rati resolves declarative typed specs into fully-loaded props, with types inferred end-to-end from backend types. Resolution is all-or-nothing — a half-resolved bag is incoherent. Naming is deliberately plain English mapped to concepts React devs already know. **Never coin a new term** in the public API — the internal engine name `mandala` is the lone exception, and stays internal, so callers only ever see `island`/`route`.
+Design intent (the "why"): the author dislikes hook-style data loading (react-query/SWR) that makes components manage loading states and re-declare types. rati resolves declarative typed specs into fully-loaded props, with types inferred end-to-end from backend types. Resolution is all-or-nothing — a half-resolved bag is incoherent.
+
+<!--r-->
+
+Naming is deliberately plain English: the public surface reuses words React developers already know. The engine name `mandala` stays internal, so callers only ever see `island`/`route`.
+
+evidence: ⭑DEV-1, approved 2026-10-16, dropped the ban on a coined term.
+
+<!--/r-->
