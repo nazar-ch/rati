@@ -4,15 +4,5 @@
     "extends": "../node_modules/@jnana-app/kit/dprint.json",
     // dprint refuses `includes` in an extended base, so every consumer repeats this line.
     "includes": ["../**/*.md"],
-    // dprint reads no `.git/info/exclude` from a linked worktree, the pool brief's one ignore, so the
-    // first entry keeps the Markdown gate off it (kit◊FND-213). dprint refuses `excludes` in an
-    // extended base.
-    "excludes": [
-        "../.jnana-kit-brief.md",
-        "../**/node_modules",
-        "../**/.git",
-        "../**/.yarn",
-        "../**/dist",
-        "../**/coverage"
-    ]
+    "excludes": ["../**/.yarn", "../**/dist", "../**/coverage"]
 }
