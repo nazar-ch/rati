@@ -282,7 +282,7 @@ The public face is the `Router` interface (`router.ts`): table-blind, typed off 
 
 ## Testing
 
-Suites live in `packages/rati/src/__tests__/` (deterministic `mandala/`, `router/`, `scope/` plus the randomized `fuzz/`). The testing strategy — the contract-altitude rule, the deterministic pin list, the fuzz harness design — is work/archive/mandala-testing.md; the execution effort is work/archive/efforts/mandala-fuzz/README.md. Suspense-facing testing rules (the async-act mount requirement above all) are cataloged in `packages/rati/src/__tests__/suspense-situations.md`.
+Suites live in `packages/rati/src/__tests__/` (e.g. the deterministic `mandala/`, `router/` and `scope/`, the randomized `fuzz/`). The testing strategy (e.g. the contract-altitude rule, the deterministic pin list, the fuzz harness design) is work/archive/mandala-testing.md; the execution effort is work/archive/efforts/mandala-fuzz/README.md. Suspense-facing testing rules (the async-act mount requirement above all) are cataloged in `packages/rati/src/__tests__/suspense-situations.md`.
 
 The utilities the suites lean on ship as the public **`rati/testing`** entry (`src/testing/` — `deferred`, `flush`, `controllableSource`, `renderIsland`, `createTestRouter`, `prerenderToString`/`ssrRender`), so both a consumer and rati's own suites use one implementation.
 
