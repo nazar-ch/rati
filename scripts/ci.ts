@@ -1,23 +1,5 @@
-// scripts/ci.ts — the release ritual: the two checks the kit's standard battery does NOT run
-// (`yarn ci`, or `node scripts/ci.ts` directly). Every stage runs even when an earlier one fails;
-// the summary names the failures and the exit code is theirs.
-//
-//   node scripts/ci.ts                        # both stages
-//   node scripts/ci.ts build                  # one, by name
-//   FUZZ_RUNS=<n> node scripts/ci.ts fuzz     # deepen the randomized stage
-//   FUZZ_SEED=<n> node scripts/ci.ts fuzz     # pin the seed (reproduce a failure)
-//
-// THIS IS NOT THE PRE-PUSH GATE — that is bare `verify.ts`, the kit's standard battery. These are
-// the two checks no push pays for, run before a release or after a change to code a fuzz suite
-// exercises, or to the packaging:
-//
-//   - `fuzz` re-runs only the randomized suites at a raised budget: the battery's `test` step runs
-//     them at a tiny default budget, which is weak evidence for the fuzz invariants.
-//   - `build` produces the library bundle + d.ts and both example apps, a release-time fact rather
-//     than a per-push one; ./steps.ts composes each workspace's build.
-//
-// Every start goes through a wrapper of @jnana-app/commands, built in the `import.meta.main` block
-// and handed to `main`.
+// scripts/ci.ts — the release ritual, `yarn ci [stage…]`: the checks the kit's standard battery
+// does NOT run. docs/internals.md says when to run it and why each stage stays out of the battery.
 
 import path from 'node:path';
 import process from 'node:process';
