@@ -103,6 +103,6 @@ if (import.meta.main) {
         process.argv.slice(2),
         { vp: new Vp(), tsc: new Tsc(), compiler: declaredCompiler() },
         root,
-        process.env['FUZZ_RUNS'] ?? '500',
+        process.env['FUZZ_RUNS'] ?? 'deep',
     );
 }
