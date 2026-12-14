@@ -8,8 +8,8 @@
 //   FUZZ_SEED=<n> node scripts/ci.ts fuzz     # pin the seed (reproduce a failure)
 //
 // THIS IS NOT THE PRE-PUSH GATE — that is bare `verify.ts`, the kit's standard battery. These are
-// the two checks no push pays for, run before a release or after a change to the mandala engine or
-// the packaging:
+// the two checks no push pays for, run before a release or after a change to code a fuzz suite
+// exercises, or to the packaging:
 //
 //   - `fuzz` re-runs only the randomized suites at a raised budget: the battery's `test` step runs
 //     them at a tiny default budget, which is weak evidence for the fuzz invariants.
