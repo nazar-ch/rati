@@ -4,14 +4,6 @@ Four generative review directions over rati, each run as its own session — mai
 
 Out of scope for every direction: `packages/rati/src/data/`, whose roadmap is the data-package effort's; documentation and website work, which are separate efforts; and anything already decided against — the research tree's rejected options stay rejected unless a session brings genuinely new evidence, and then the output is a "reopen?" note rather than a re-proposal.
 
-## Sequence
-
-The four directions are independent and run in any order, one session per item, no orchestration. Best after the scope-and-island effort lands, so no session proposes what is already landing; testing-and-dx is context rather than a gate, and production-review runs before, after or interleaved, since it asks a different question.
-
-The fence between the two outward-looking directions: IMP-01 compares against other frameworks' features, IMP-03 walks the adoption path into a real existing app. IMP-02 looks inward at the model's unexploited structure, and IMP-04 is the unconstrained redesign pass.
-
-Close-out, once all four have filed: a closing session reconciles the overlaps between their outputs — two sessions converging on one idea is signal, and the reconciliation note says so — then archives this effort. Graduating any proposal to a planned effort is the maintainer's separate call.
-
 ## Orchestration notes
 
 - **Every session starts by reading the existing design space** and may only propose net-new or materially sharpened directions. A proposal duplicating a recorded direction is the session failing its first instruction, and citing the record it *extends* is how a session proves it read them. The inventory, verified at cut:

@@ -24,8 +24,3 @@ The warnings are noise a consumer cannot silence without turning the check off f
 ## Shape of the cure (not settled here)
 
 Wrap the imperative reads in MobX's `untracked()` at the three sites, so a read that is deliberately not a derivation says so. `rati/data` already depends on MobX, and `untracked` is a no-op cost. The utils comparison is the awkward one — it is core, MobX-free, and reached from `rati/mobx`'s bridge rather than by importing MobX itself; the option there is to keep the read untracked at the bridge instead.
-
-## Verify
-
-- A consumer app under `configure({ observableRequiresReaction: true })` submits a form, primes a query and re-resolves a source over an observable value, with zero `[mobx]` warnings attributed to `rati`.
-- The gate (the command `config/kit.json` `verify` names).
