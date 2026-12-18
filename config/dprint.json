@@ -1,0 +1,8 @@
+{
+    // dprint resolves `extends` as a path, never a package name, and node_modules sits beside this
+    // config in every checkout and every worktree slot.
+    "extends": "../node_modules/@jnana-app/kit/dprint.json",
+    // dprint refuses `includes` in an extended base, so every consumer repeats this line.
+    "includes": ["../**/*.md"],
+    "excludes": ["../**/.yarn", "../**/dist", "../**/coverage"]
+}
