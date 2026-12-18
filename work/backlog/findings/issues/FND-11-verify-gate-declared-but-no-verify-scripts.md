@@ -33,8 +33,3 @@ Every kit consumer's contract is "verify before you push", and the manifest adve
 ## Shape of the cure (not settled here)
 
 Either rename/alias the existing scripts into the `verify:*` namespace the runner enumerates (`verify:fmt`, `verify:lint`, `verify:typecheck`, `verify:test` — likely what `ci` already chains), or point the manifest's `verify` at `vp run ci` if that script is meant to be the gate. The first keeps rati on the shared runner and its per-step reporting; the second is one line but opts out of it.
-
-## Verify
-
-- `node_modules/.bin/kit-verify` from a clean checkout exits 0 and names the steps it ran.
-- A deliberate lint/type error makes it exit non-zero and names the failing step.
