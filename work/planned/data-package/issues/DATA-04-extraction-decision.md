@@ -13,8 +13,3 @@ status: draft
 - **Package location**: a workspace here (`packages/rati-data`, keeping the `rati-dev` source-consumption trick for Jnana) vs staying an entry for good. Staying an entry costs: mobx-shaped code rides the core package's versioning and peer surface; the "core stays uSES-only" line blurs in the package listing.
 - **`rati/mobx` absorption**: once the package exists, does `observableSource` move into it (one fewer entry) or stay the neutral bridge others build on? Today `rati/data` imports it from `../mobx/` — extraction must pick a direction.
 - **Entry layout**: one entry, or a `…/form` subpath so data-only consumers don't see forms. Bundle-size reality check first: everything tree-shakes (`sideEffects: false`), so the subpath is API hygiene, not bytes.
-
-## Boundaries
-
-- No API changes ride along; this is packaging only.
-- Whatever the outcome, `SourceSymbol` identity across entries must survive (the rolldown shared-chunk note in vite.config.ts — a second package must import rati's runtime, not duplicate it).

@@ -18,11 +18,3 @@ The agreed direction, *if* this is ever taken, is two-level on both sides — su
 - a slim `submitStatus: 'idle' | 'submitting' | 'saved' | 'failed'`, clearing to `'idle'` on any field edit or new submit, failure detail staying on `form.error` — the candidate if evidence accumulates.
 
 Decision: **nothing in rati for now.** jnana adds its own helper (part of the adoption record in jnana's tracker) and the topic is revisited once that helper's real shape and usage are known — the third independent hand-roll is the bar that cuts this into an assignable item.
-
-## Boundaries (standing)
-
-- Whatever lands must keep `submit()`'s action-compatibility (never rejects).
-
-## Verify
-
-- N/A until re-opened; this record is the parking spot so the discussion isn't re-derived.
