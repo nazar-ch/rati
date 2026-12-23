@@ -3,5 +3,5 @@
     // profile; the browser half is src/tsconfig.json. No `customConditions`: plain Node resolves
     // `rati/server` through the PUBLISHED entry, which the `prep` step in config/kit.json builds.
     "extends": "@jnana-app/kit/tsconfig/configs.json",
-    "include": ["serve.ts", "built-server.d.ts", "vite.config.ts"]
+    "include": ["serve.ts", "built-server.ts", "vite.config.ts"]
 }

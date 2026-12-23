@@ -5,7 +5,7 @@
     "type": "module",
     "imports": {
         "#ssr-demo/built-server": {
-            "types": "./built-server.d.ts",
+            "types": "./built-server.ts",
             "default": "./dist/server/entry-server.js"
         },
         "#ssr-demo/*": "./src/*"
