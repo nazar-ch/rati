@@ -13,7 +13,7 @@
 
 <!--r-->
 
-- rati uses **relative imports** (no `#` path alias), and no barrel beyond `main.ts`. Every relative specifier carries an explicit `.js` extension — `./scope/scope.js`, a directory as `./data/index.js`.
+- An import that leaves its file's directory goes through the `#rati/` alias, one inside it is relative, and there is no barrel beyond `main.ts`. Each carries an explicit `.js` extension — `#rati/scope/scope.js`, a directory as `./data/index.js`.
 
 evidence: tsc copies the specifier into the emitted `.d.ts` verbatim, so an extensionless one is unresolvable to a `nodenext` consumer (kit◊KC-42).
 

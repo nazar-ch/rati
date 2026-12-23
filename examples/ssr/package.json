@@ -4,6 +4,10 @@
     "private": true,
     "type": "module",
     "imports": {
+        "#ssr-demo/built-server": {
+            "types": "./built-server.ts",
+            "default": "./dist/server/entry-server.js"
+        },
         "#ssr-demo/*": "./src/*"
     },
     "scripts": {

@@ -298,21 +298,21 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@jnana-app/commands@https://packages.r2.jnana.app/jnana-app-commands/jnana-app-commands-0.0.27-e5c13b739eccc0bed30f55e1af6b1d84.tgz":
-  version: 0.0.27
-  resolution: "@jnana-app/commands@https://packages.r2.jnana.app/jnana-app-commands/jnana-app-commands-0.0.27-e5c13b739eccc0bed30f55e1af6b1d84.tgz"
+"@jnana-app/commands@https://packages.r2.jnana.app/jnana-app-commands/jnana-app-commands-0.0.28-1ea94e43543b573cbbaf811ddf56c78c.tgz":
+  version: 0.0.28
+  resolution: "@jnana-app/commands@https://packages.r2.jnana.app/jnana-app-commands/jnana-app-commands-0.0.28-1ea94e43543b573cbbaf811ddf56c78c.tgz"
   peerDependencies:
     "@types/node": "*"
   peerDependenciesMeta:
     "@types/node":
       optional: true
-  checksum: 10/bd07019aa9523b7aa30a952d1819a9959842e1d923a10002b1880b06bd83a8d1f507679858798695f904aa16d87cb1ac0c7f6777ad84bfc44dd554d27915fb26
+  checksum: 10/ec049861156165bedf8c4b83faeecbe899f67a07833aa9e7b21133d5fc4ac9725d28f02d482d0973badb320dba9ab5cbec702b27e1ddc0acf4f4fd45bc75e5e1
   languageName: node
   linkType: hard
 
-"@jnana-app/kit@https://packages.r2.jnana.app/jnana-app-kit/jnana-app-kit-0.0.74-594dee71f0dc8704463792354e597914.tgz":
-  version: 0.0.74
-  resolution: "@jnana-app/kit@https://packages.r2.jnana.app/jnana-app-kit/jnana-app-kit-0.0.74-594dee71f0dc8704463792354e597914.tgz"
+"@jnana-app/kit@https://packages.r2.jnana.app/jnana-app-kit/jnana-app-kit-0.0.75-32ce52b67656ed578440f33c5f066571.tgz":
+  version: 0.0.75
+  resolution: "@jnana-app/kit@https://packages.r2.jnana.app/jnana-app-kit/jnana-app-kit-0.0.75-32ce52b67656ed578440f33c5f066571.tgz"
   dependencies:
     "@tsconfig/node26": "npm:^26.0.0"
     "@tsconfig/strictest": "npm:^2.0.8"
@@ -326,7 +326,7 @@ __metadata:
       optional: true
     jsdom:
       optional: true
-  checksum: 10/82b513fd49c8776885ee42592974b9e4554542b1ab0501f8be6f5ddc6e744cc3e369f4bde517127d3724ed6a3dcf35ff95d04f7ae375b7f7c66ad759356844e7
+  checksum: 10/0c3a623490c03427528b7113ae701ba9174a98fb3ded08f10c7a9c80ac0cd8a44ca4d29e17f5bcab6c15cacba3b972aa758f19a75b53a29903fb3464c72e7ea7
   languageName: node
   linkType: hard
 
