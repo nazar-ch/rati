@@ -328,12 +328,13 @@ describe('retry — live-shaped timing', () => {
         };
     }
 
-    /** Step fake time 1ms at a time so `clock.now` tracks when each load actually started. */
+    /**
+     * Jump fake time by `ms`, `clock.now` with it. A rejection settles only when the jump ends,
+     * so a jump never crosses one: it stops where a load fails, and again where a wait ends.
+     */
     async function run(clock: { now: number }, ms: number): Promise<void> {
-        for (let tick = 0; tick < ms; tick++) {
-            clock.now += 1;
-            await advance(1);
-        }
+        clock.now += ms;
+        await advance(ms);
     }
 
     test('the backoff counts from the failure, not from the attempt’s start', async () => {
@@ -343,14 +344,16 @@ describe('retry — live-shaped timing', () => {
         const handle = await renderIsland(slowConfig(calls, clock), { props: { id: 'a' } });
 
         // Attempt 1 starts at 0 and fails at LATENCY; the first wait runs from the failure.
-        await run(clock, LATENCY + BACKOFF - 1);
+        await run(clock, LATENCY);
+        await run(clock, BACKOFF - 1);
         expect(calls).toHaveLength(1);
         await run(clock, 1);
         expect(calls).toEqual([0, LATENCY + BACKOFF]);
 
         // Attempt 2 fails LATENCY later; the doubled wait runs from THAT failure — armed
         // when the attempt started, the third would land BACKOFF*2 early, mid-flight.
-        await run(clock, LATENCY + BACKOFF * 2 - 1);
+        await run(clock, LATENCY);
+        await run(clock, BACKOFF * 2 - 1);
         expect(calls).toHaveLength(2);
         await run(clock, 1);
         expect(calls).toEqual([0, LATENCY + BACKOFF, (LATENCY + BACKOFF) * 2 + BACKOFF]);
