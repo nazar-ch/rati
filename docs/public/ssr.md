@@ -251,7 +251,7 @@ await serve({
 
 It serves files from `staticDir` with correct MIME types (a browser rejects a `<script type="module">` served without a JavaScript type) and sends everything else to the handler — so an unknown path is your app's 404 page, not this server's. It is dependency-free and deliberately plain: no compression, no caching headers, no clustering. Fine at this scale; put a CDN in front for real traffic.
 
-`examples/ssr/serve.ts` is the whole thing in ~12 lines.
+`examples/ssr/serve.ts` is the whole server. TypeScript finds no types in the built entry, so the example declares them in `examples/ssr/built-server.ts` and imports the entry as `#ssr-demo/built-server`, which the `imports` of its `package.json` maps to both files.
 
 ## The per-request lifecycle
 

@@ -4,8 +4,8 @@
 // and what renders. No manifest is read: the built entry-server carries the hashed assets
 // (virtual:rati/assets).
 //
-// Run it with `vp run ssr-demo#start`, after `vp run rati#build`: plain node resolves
-// `rati/server` through the published entry (dist/), never the `rati-dev` condition.
+// Run it with `vp run ssr-demo#start`, after `vp run rati#build` and `vp run ssr-demo#build`: plain
+// node resolves `rati/server` through the published entry (dist/), never the `rati-dev` condition.
 import { readFile } from 'node:fs/promises';
 
 import { createRequestHandler, serve } from 'rati/server';
