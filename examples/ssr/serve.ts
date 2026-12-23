@@ -9,18 +9,11 @@
 import { readFile } from 'node:fs/promises';
 
 import { createRequestHandler, serve } from 'rati/server';
-import type { RenderAppResult, RenderAssets } from 'rati/ssr';
 
-// The built bundle carries no types, so the app asserts its contract here: `render`, and
-// the assets entry-server re-exports for the fallback. Every URL here resolves against
-// this file, never the cwd.
-const built = new URL('dist/server/entry-server.js', import.meta.url);
-const { render, assets } = (await import(built.href)) as {
-    render: (url: string) => Promise<RenderAppResult>;
-    assets: RenderAssets;
-};
+import { assets, render } from '#ssr-demo/built-server';
 
-// Source, not a build output: the shell carries nothing hashed, so no build rewrites it.
+// Source, not a build output: the shell carries nothing hashed, so no build rewrites it. Every URL
+// here resolves against this file, never the cwd.
 const template = await readFile(new URL('index.html', import.meta.url), 'utf-8');
 
 await serve({

@@ -1,5 +1,6 @@
 import { describe, test, expect } from 'vite-plus/test';
 
+import { loadModule } from '@jnana-app/kit/lib/load-module';
 import type { Manifest } from 'vite-plus';
 
 import { buildAssets, devAssets } from '#rati/vite/assets.js';
@@ -15,9 +16,8 @@ async function evaluate(code: string): Promise<{
     styleTags: string;
     preloadTagsFor: (moduleId: string) => string;
 }> {
-    return (await import(
-        `data:text/javascript;base64,${Buffer.from(code).toString('base64')}`
-    )) as never;
+    const url = `data:text/javascript;base64,${Buffer.from(code).toString('base64')}`;
+    return (await loadModule(new URL(url))) as never;
 }
 
 /*

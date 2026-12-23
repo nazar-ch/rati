@@ -4,13 +4,13 @@
 
 import { readFileSync } from 'node:fs';
 import { copyFile } from 'node:fs/promises';
-import { createRequire } from 'node:module';
 import path from 'node:path';
 import process from 'node:process';
 
 import type { Started } from '@jnana-app/commands/command';
 import type { Tsc } from '@jnana-app/commands/tsc';
 import type { Vp } from '@jnana-app/commands/vp';
+import { packageFile } from '@jnana-app/kit/lib/installed-package';
 
 /** Copies the step's output to this process's own and answers its exit status; a SIGINT here
  *  reaches the step, which leads a process group of its own, and then ends this process. */
@@ -31,7 +31,7 @@ export async function attached(step: Started): Promise<number> {
 /** The absolute path of the `tsc` bin of the `typescript` package rati declares. */
 export function declaredCompiler(): string {
     // `typescript`'s `exports` leaves out `bin/tsc`, so the bin is read off its manifest.
-    const manifestPath = createRequire(import.meta.url).resolve('typescript/package.json');
+    const manifestPath = packageFile('typescript/package.json', import.meta.url);
     const manifest = JSON.parse(readFileSync(manifestPath, 'utf8')) as { bin?: { tsc?: unknown } };
     const bin = manifest.bin?.tsc;
     if (typeof bin !== 'string') throw new Error(`${manifestPath} declares no \`tsc\` bin`);
