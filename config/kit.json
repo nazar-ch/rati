@@ -17,7 +17,7 @@
     "loadedByPath": [
         {
             "path": "examples/ssr/src/entry-server.tsx",
-            "reason": "examples/ssr/serve.ts imports its build output, dist/server/entry-server.js, by URL for `render` and `assets`, and `vp dev` renders through it by ratiSsr()'s default entry",
+            "reason": "examples/ssr/serve.ts imports its build output, dist/server/entry-server.js, for `render` and `assets`, and `vp dev` renders through it by ratiSsr()'s default entry",
         },
     ],
 
