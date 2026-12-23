@@ -298,15 +298,15 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@jnana-app/commands@https://packages.r2.jnana.app/jnana-app-commands/jnana-app-commands-0.0.28-1ea94e43543b573cbbaf811ddf56c78c.tgz":
-  version: 0.0.28
-  resolution: "@jnana-app/commands@https://packages.r2.jnana.app/jnana-app-commands/jnana-app-commands-0.0.28-1ea94e43543b573cbbaf811ddf56c78c.tgz"
+"@jnana-app/commands@https://packages.r2.jnana.app/jnana-app-commands/jnana-app-commands-0.0.29-238546d97d4ab81ae55b028a51797bad.tgz":
+  version: 0.0.29
+  resolution: "@jnana-app/commands@https://packages.r2.jnana.app/jnana-app-commands/jnana-app-commands-0.0.29-238546d97d4ab81ae55b028a51797bad.tgz"
   peerDependencies:
     "@types/node": "*"
   peerDependenciesMeta:
     "@types/node":
       optional: true
-  checksum: 10/ec049861156165bedf8c4b83faeecbe899f67a07833aa9e7b21133d5fc4ac9725d28f02d482d0973badb320dba9ab5cbec702b27e1ddc0acf4f4fd45bc75e5e1
+  checksum: 10/82e84a1a8f9320e6e341457cd26924312e132147af6cf10763d64c679b248f814cb8bc3a46d466763efe0f3436349609248581fab2dcaa92c8ece3a50de89807
   languageName: node
   linkType: hard
 
