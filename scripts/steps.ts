@@ -8,8 +8,8 @@ import path from 'node:path';
 import process from 'node:process';
 
 import type { Started } from '@jnana-app/commands/command';
-import type { Tsc } from '@jnana-app/commands/tsc';
-import type { Vp } from '@jnana-app/commands/vp';
+import { type CompileReport, type Tsc, TscFailure } from '@jnana-app/commands/tsc';
+import { type Vp, VpFailure } from '@jnana-app/commands/vp';
 import { packageFile } from '@jnana-app/kit/lib/installed-package';
 
 /** Copies the step's output to this process's own and answers its exit status; a SIGINT here
@@ -54,32 +54,62 @@ const WORKSPACE_DIRS: Record<Workspace, string> = {
     'ssr-demo': 'examples/ssr',
 };
 
+/** The status answered for a failed build step whose operation hands over none: a compile that
+ *  printed diagnostics, or a program that a signal ended or that never started. */
+const STEP_FAILED = 1;
+
 /** Builds `workspace` of the checkout at `root`, its output streamed, and answers the status of
- *  the first step that failed, `0` where none did. */
+ *  the first step that failed, its failure printed, or `0` where none did. */
 export async function buildWorkspace(
+    workspace: Workspace,
+    programs: BuildPrograms,
+    root: string,
+): Promise<number> {
+    try {
+        const clean = await runBuild(workspace, programs, root);
+        return clean ? 0 : STEP_FAILED;
+    } catch (error) {
+        if (!(error instanceof VpFailure || error instanceof TscFailure)) throw error;
+        process.stderr.write(error.stderr);
+        console.error(`${workspace}: ${error.program} ${error.why}`);
+        return error.status ?? STEP_FAILED;
+    }
+}
+
+/** Runs the steps of `workspace`'s build in order, and answers false at a compile that printed
+ *  diagnostics; a program that failed throws. */
+async function runBuild(
     workspace: Workspace,
     { vp, tsc, compiler }: BuildPrograms,
     root: string,
-): Promise<number> {
+): Promise<boolean> {
     const cwd = path.join(root, WORKSPACE_DIRS[workspace]);
-    const bundle = (): number => vp.build({ cwd, streamed: true }).status;
     switch (workspace) {
         case 'rati': {
-            const bundled = bundle();
-            if (bundled !== 0) return bundled;
+            vp.build({ cwd, streamed: true });
             const project = 'tsconfig.build.json';
-            const declared = tsc.emitProject({ compiler, project, cwd, streamed: true }).status;
-            if (declared !== 0) return declared;
+            if (!reported(tsc.emitProject({ compiler, project, cwd, streamed: true })))
+                return false;
             const client = path.join('vite', 'client.d.ts');
             await copyFile(path.join(cwd, 'src', client), path.join(cwd, 'dist', client));
-            return 0;
+            return true;
         }
         case 'demo': {
             const project = 'src/tsconfig.json';
-            const checked = tsc.checkProject({ compiler, project, cwd, streamed: true }).status;
-            return checked !== 0 ? checked : bundle();
+            if (!reported(tsc.checkProject({ compiler, project, cwd, streamed: true })))
+                return false;
+            vp.build({ cwd, streamed: true });
+            return true;
         }
         case 'ssr-demo':
-            return bundle();
+            vp.build({ cwd, streamed: true });
+            return true;
     }
+}
+
+/** Prints the stderr of a compile, which `streamed` leaves captured, and answers whether the
+ *  compile printed no diagnostic. */
+function reported({ clean, stderr }: CompileReport): boolean {
+    process.stderr.write(stderr);
+    return clean;
 }
