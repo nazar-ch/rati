@@ -305,16 +305,16 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@jnana-app/kit@https://packages.r2.jnana.app/jnana-app-kit/jnana-app-kit-0.0.80-c684360325ed31f1edfb72d15902da21.tgz":
-  version: 0.0.80
-  resolution: "@jnana-app/kit@https://packages.r2.jnana.app/jnana-app-kit/jnana-app-kit-0.0.80-c684360325ed31f1edfb72d15902da21.tgz"
+"@jnana-app/kit@https://packages.r2.jnana.app/jnana-app-kit/jnana-app-kit-0.0.81-02f4dbfa5e5927ac0b4ded5ea53cae97.tgz":
+  version: 0.0.81
+  resolution: "@jnana-app/kit@https://packages.r2.jnana.app/jnana-app-kit/jnana-app-kit-0.0.81-02f4dbfa5e5927ac0b4ded5ea53cae97.tgz"
   dependencies:
     "@tsconfig/node26": "npm:^26.0.0"
     "@tsconfig/strictest": "npm:^2.0.8"
     "@tsconfig/vite-react": "npm:^8.1.1"
   peerDependencies:
     "@jnana-app/commands": ">=0.0.33"
-  checksum: 10/24b7a70c6f4a7cf87889ee05901d35588f07411e5e06a78798c5e193c7a63dcec8b311e1b36ea547dd1aa0d41857810d9e87bc909a2f06b41795bb153a65004e
+  checksum: 10/85235d3cda640b82317210e85f524f7576b929950f44c4f41a2483305bfcb8d9487eb20eeeade5e8e37c1ce09d9bc3c940cae95db35656409dfdd1fe909ac458
   languageName: node
   linkType: hard
 
