@@ -298,35 +298,23 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@jnana-app/commands@https://packages.r2.jnana.app/jnana-app-commands/jnana-app-commands-0.0.32-bab0f2761e28fe5c4565b7785e52bd76.tgz":
-  version: 0.0.32
-  resolution: "@jnana-app/commands@https://packages.r2.jnana.app/jnana-app-commands/jnana-app-commands-0.0.32-bab0f2761e28fe5c4565b7785e52bd76.tgz"
-  peerDependencies:
-    "@types/node": "*"
-  peerDependenciesMeta:
-    "@types/node":
-      optional: true
-  checksum: 10/9656a7e3482a4c315491bac73c15c159697fde95805326beef94d4788320ac7a8b96ca37efe68f5ee44a9a786418399d5151185c9ea1d297c8a4c82b6edc6780
+"@jnana-app/commands@https://packages.r2.jnana.app/jnana-app-commands/jnana-app-commands-0.0.33-b86ed40e0a1ef33b45fa864dc5a8fd1f.tgz":
+  version: 0.0.33
+  resolution: "@jnana-app/commands@https://packages.r2.jnana.app/jnana-app-commands/jnana-app-commands-0.0.33-b86ed40e0a1ef33b45fa864dc5a8fd1f.tgz"
+  checksum: 10/2ad2e7592562af5fff04b0f7ceb4012eeb7e6482da99ea94ef182f5d10cc807a7d4ba77fdc28e9f78b18ab9b64772b19f95f60a95d98733291b6c593d3f4e3fe
   languageName: node
   linkType: hard
 
-"@jnana-app/kit@https://packages.r2.jnana.app/jnana-app-kit/jnana-app-kit-0.0.79-0058134ff5e5ed7bb57ade5d35caaa41.tgz":
-  version: 0.0.79
-  resolution: "@jnana-app/kit@https://packages.r2.jnana.app/jnana-app-kit/jnana-app-kit-0.0.79-0058134ff5e5ed7bb57ade5d35caaa41.tgz"
+"@jnana-app/kit@https://packages.r2.jnana.app/jnana-app-kit/jnana-app-kit-0.0.80-c684360325ed31f1edfb72d15902da21.tgz":
+  version: 0.0.80
+  resolution: "@jnana-app/kit@https://packages.r2.jnana.app/jnana-app-kit/jnana-app-kit-0.0.80-c684360325ed31f1edfb72d15902da21.tgz"
   dependencies:
     "@tsconfig/node26": "npm:^26.0.0"
     "@tsconfig/strictest": "npm:^2.0.8"
     "@tsconfig/vite-react": "npm:^8.1.1"
   peerDependencies:
-    "@jnana-app/commands": "*"
-    "@types/node": "*"
-    jsdom: "*"
-  peerDependenciesMeta:
-    "@types/node":
-      optional: true
-    jsdom:
-      optional: true
-  checksum: 10/e21586d09663e7d5fcfe3bf14012445b12d9d1906ab89a7d47db7e1a0086afd45117b29b2f78b29377a1229bc348e95d7a0fb7ea60e69a3b70d34f3a063fe48b
+    "@jnana-app/commands": ">=0.0.33"
+  checksum: 10/24b7a70c6f4a7cf87889ee05901d35588f07411e5e06a78798c5e193c7a63dcec8b311e1b36ea547dd1aa0d41857810d9e87bc909a2f06b41795bb153a65004e
   languageName: node
   linkType: hard
 
