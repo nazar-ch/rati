@@ -66,6 +66,22 @@
         },
     },
 
+    "testImports": [
+        "@jnana-app/kit/lib/load-module",
+        "@jnana-app/kit/lib/time-scale",
+        "@testing-library/react",
+        "fast-check",
+        "mobx",
+        "node:fs/promises",
+        "node:os",
+        "node:path",
+        "node:url",
+        "react",
+        "react-dom/client",
+        "react-dom/server",
+        "vite-plus",
+    ],
+
     "testIsolation": {
         "state": "off",
         "reason": "rati is outside the targets of the effort that brings the runtime's permission flags to test runners (kit◊TB-31)",
