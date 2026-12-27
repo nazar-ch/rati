@@ -1,10 +1,13 @@
 import { describe, test, expect, afterEach } from 'vite-plus/test';
 
-import { Component, type ReactNode } from 'react';
+import { act, Component, type ReactNode } from 'react';
 
+import { takeReactReports } from '#rati/__tests__/react-console/takeReactReports.js';
 import { useScopeControls } from '#rati/mandala/controls.js';
 import { scope, input } from '#rati/scope/scope.js';
 import { controllableSource, deferred, flush, renderIsland, cleanup } from '#rati/testing/index.js';
+
+takeReactReports('caught error');
 
 afterEach(cleanup);
 
@@ -97,11 +100,11 @@ describe('phase', () => {
         });
         expect(statusOf(handle)).toEqual({ phase: 'ready', isStale: false });
 
-        source.setPending();
+        act(() => source.setPending());
         await flush();
         expect(statusOf(handle)).toEqual({ phase: 'loading', isStale: false });
 
-        source.setReady('back');
+        act(() => source.setReady('back'));
         await flush();
         expect(statusOf(handle)).toEqual({ phase: 'ready', isStale: false });
     });
@@ -166,7 +169,7 @@ describe('retry', () => {
         await flush();
         expect(runs).toBe(1);
 
-        handle.controls().retry();
+        await act(async () => handle.controls().retry());
         await flush();
 
         expect(runs).toBe(2);

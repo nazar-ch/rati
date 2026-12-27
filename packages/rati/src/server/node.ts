@@ -24,6 +24,8 @@ export interface ServeOptions {
     staticDir?: string | URL;
     /** Default: `$PORT`, or `3000` — the hosts that pick the port announce it that way. */
     port?: number;
+    /** Told the server's URL once it listens. Default: prints it on the console. */
+    onListening?: (url: string) => void;
 }
 
 /** Resolves once the server is listening; the `Server` is yours to `close()`. */
@@ -47,8 +49,12 @@ export async function serve(options: ServeOptions): Promise<Server> {
 
     const address = server.address();
     const bound = typeof address === 'object' && address ? address.port : port;
-    console.log(`rati/server listening on http://localhost:${bound}`);
+    (options.onListening ?? printUrl)(`http://localhost:${bound}`);
     return server;
+}
+
+function printUrl(url: string): void {
+    console.log(`rati/server listening on ${url}`);
 }
 
 async function reply(

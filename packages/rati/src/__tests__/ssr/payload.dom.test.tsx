@@ -156,11 +156,13 @@ describe('unclaimed-payload watchdog', () => {
 
         // The island's registry key is unknowable without a server pass, so this provides no
         // data at all: an empty payload arms nothing and must not warn.
-        render(
-            <HydrationProvider data={undefined} seeds={undefined}>
-                <Island />
-            </HydrationProvider>,
-        );
+        await act(async () => {
+            render(
+                <HydrationProvider data={undefined} seeds={undefined}>
+                    <Island />
+                </HydrationProvider>,
+            );
+        });
 
         await act(async () => {
             await vi.advanceTimersByTimeAsync(3500);

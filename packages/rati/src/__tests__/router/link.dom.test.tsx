@@ -72,12 +72,20 @@ describe('<Link> navigates to the anchor-resolved URL', () => {
     test('a cross-origin href is left to the browser, not pushed', () => {
         const { router, anchor } = renderLinkAt('/a/b/c', 'https://example.com/x');
         const navigate = vi.spyOn(router, 'navigate');
+        // The case takes the browser's place: jsdom follows no link and prints that it doesn't.
+        const followed = vi.fn((event: Event) => {
+            const left = !event.defaultPrevented;
+            event.preventDefault();
+            return left;
+        });
+        window.addEventListener('click', followed, { once: true });
 
         act(() => {
             fireEvent.click(anchor);
         });
 
         expect(navigate).not.toHaveBeenCalled();
+        expect(followed).toHaveReturnedWith(true);
         router.dispose();
     });
 

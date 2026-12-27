@@ -17,11 +17,7 @@ export default defineKitConfig({
         },
         include: ['src/__tests__/**/*.test.{ts,tsx}'],
         setupFiles: ['./vitest.setup.ts'],
-        typecheck: {
-            enabled: true,
-            checker: 'tsc',
-            include: ['src/__tests__/**/*.test-d.ts'],
-            tsconfig: './src/__tests__/tsconfig.json',
-        },
+        // Never `typecheck.enabled`: vitest prints an unmarked notice at each start under it, and the
+        // gate's `typecheck` step compiles every `*.test-d.ts` with the rest of the test tree.
     },
 });
