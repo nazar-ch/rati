@@ -298,23 +298,23 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@jnana-app/commands@https://packages.r2.jnana.app/jnana-app-commands/jnana-app-commands-0.0.35-af4f40844c8766779950b1b461174ce7.tgz":
-  version: 0.0.35
-  resolution: "@jnana-app/commands@https://packages.r2.jnana.app/jnana-app-commands/jnana-app-commands-0.0.35-af4f40844c8766779950b1b461174ce7.tgz"
-  checksum: 10/3bcf719bf1f54d7944da402b9e7ca52f486e6e0ce3c33119eef56f2eba6ef9208c65726d871d36d33f376230acca3d85188e653e3dba55cd09d0419aec1f8250
+"@jnana-app/commands@https://packages.r2.jnana.app/jnana-app-commands/jnana-app-commands-0.0.36-8f952167b44654f8589643788282dd98.tgz":
+  version: 0.0.36
+  resolution: "@jnana-app/commands@https://packages.r2.jnana.app/jnana-app-commands/jnana-app-commands-0.0.36-8f952167b44654f8589643788282dd98.tgz"
+  checksum: 10/61c5bec32312603449666209d7db12ea5169f9fffa03673a54226bb79301d6863e833cd4dc7146d1e3310bf6aef9205b2809a716550fabaf002897700a720299
   languageName: node
   linkType: hard
 
-"@jnana-app/kit@https://packages.r2.jnana.app/jnana-app-kit/jnana-app-kit-0.0.83-e75043ca89a27cb42e531b45ca395b36.tgz":
-  version: 0.0.83
-  resolution: "@jnana-app/kit@https://packages.r2.jnana.app/jnana-app-kit/jnana-app-kit-0.0.83-e75043ca89a27cb42e531b45ca395b36.tgz"
+"@jnana-app/kit@https://packages.r2.jnana.app/jnana-app-kit/jnana-app-kit-0.0.84-ddead26cd3c431797752318ffbf0ee16.tgz":
+  version: 0.0.84
+  resolution: "@jnana-app/kit@https://packages.r2.jnana.app/jnana-app-kit/jnana-app-kit-0.0.84-ddead26cd3c431797752318ffbf0ee16.tgz"
   dependencies:
     "@tsconfig/node26": "npm:^26.0.0"
     "@tsconfig/strictest": "npm:^2.0.8"
     "@tsconfig/vite-react": "npm:^8.1.1"
   peerDependencies:
     "@jnana-app/commands": ">=0.0.34"
-  checksum: 10/dfa6db81393795bf0b37e9145663dee26293da78d1beb5b6a6ff06c8288ba87a58a8cae9e6d093a9d24ec02dfdf4813a3c1db2f92cbc8aa128c5d83207c15443
+  checksum: 10/9e4be4e909c0749ec5671001623e642eebc50ec4cccffe28b81003be0e2f9c50e15ad2d1476f938d9b24c8a86c48b0289b139ffa5e4d93e59dea605e7db1feaf
   languageName: node
   linkType: hard
 
