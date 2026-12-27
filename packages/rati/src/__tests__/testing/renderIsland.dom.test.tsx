@@ -2,11 +2,14 @@ import { describe, test, expect, afterEach } from 'vite-plus/test';
 
 import { act, Component, createContext, useContext, type ReactNode } from 'react';
 
+import { takeReactReports } from '#rati/__tests__/react-console/takeReactReports.js';
 import { island } from '#rati/island/island.js';
 import { useScope } from '#rati/mandala/channel.js';
 import { scope, input } from '#rati/scope/scope.js';
 import { NotAvailableError } from '#rati/scope/source.js';
 import { controllableSource, deferred, flush, renderIsland, cleanup } from '#rati/testing/index.js';
+
+takeReactReports('caught error');
 
 afterEach(cleanup);
 

@@ -1,8 +1,11 @@
 import { describe, test, expect, afterEach } from 'vite-plus/test';
 
+import { takeReactReports } from '#rati/__tests__/react-console/takeReactReports.js';
 import { island } from '#rati/island/island.js';
 import { scope, input } from '#rati/scope/scope.js';
 import { prerenderToString, ssrRender, controllableSource, cleanup } from '#rati/testing/index.js';
+
+takeReactReports('two renderers');
 
 afterEach(cleanup);
 

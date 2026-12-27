@@ -20,6 +20,9 @@ let staticDir: string;
 /** What the handler saw, so the tests can assert on the translation into fetch. */
 const seen = vi.fn();
 
+/** The URL `serve()` announced. */
+const announced: string[] = [];
+
 async function fixture(): Promise<string> {
     const dir = await mkdtemp(join(tmpdir(), 'rati-serve-'));
     await mkdir(join(dir, 'assets'));
@@ -37,6 +40,7 @@ beforeAll(async () => {
         // Port 0: the OS picks a free one, so the suite can't collide with anything
         // (or with itself).
         port: 0,
+        onListening: (url) => announced.push(url),
         staticDir,
         handler: async (request) => {
             seen(request);
@@ -58,6 +62,10 @@ afterAll(async () => {
 function get(path: string, init?: RequestInit): Promise<Response> {
     return fetch(`${origin}${path}`, { redirect: 'manual', ...init });
 }
+
+test('announces the port it was given once it listens', () => {
+    expect(announced).toEqual([`http://localhost:${new URL(origin).port}`]);
+});
 
 describe('static files', () => {
     test.for([
@@ -189,6 +197,7 @@ describe('without a static dir', () => {
         // The CDN-fronted shape: something else serves the files.
         const bare = await serve({
             port: 0,
+            onListening: () => {},
             handler: () => Promise.resolve(new Response('app', { status: 200 })),
         });
         const address = bare.address();
@@ -213,6 +222,7 @@ describe('a handler that throws', () => {
         const error = vi.spyOn(console, 'error').mockImplementation(() => {});
         const broken = await serve({
             port: 0,
+            onListening: () => {},
             handler: () => Promise.reject(new Error('handler exploded')),
         });
         const address = broken.address();

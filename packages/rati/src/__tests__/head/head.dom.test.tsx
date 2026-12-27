@@ -4,6 +4,7 @@ import { StrictMode, useState } from 'react';
 
 import { act, cleanup, render, screen } from '@testing-library/react';
 
+import { takeReactReports } from '#rati/__tests__/react-console/takeReactReports.js';
 import { HeadProvider } from '#rati/head/HeadProvider.js';
 import { Meta } from '#rati/head/Meta.js';
 import { createHeadStore } from '#rati/head/store.js';
@@ -13,6 +14,8 @@ import { island } from '#rati/island/island.js';
 import { scope } from '#rati/scope/scope.js';
 import { headTags } from '#rati/ssr/headTags.js';
 import { controllableSource, prerenderToString } from '#rati/testing/index.js';
+
+takeReactReports('caught error');
 
 afterEach(() => {
     cleanup();
