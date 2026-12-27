@@ -2,6 +2,7 @@ import { describe, test, expect, afterEach, beforeEach, vi } from 'vite-plus/tes
 
 import { act } from 'react';
 
+import { takeReactReports } from '#rati/__tests__/react-console/takeReactReports.js';
 import { island } from '#rati/island/island.js';
 import { scope, input } from '#rati/scope/scope.js';
 import {
@@ -12,6 +13,8 @@ import {
     ssrRender,
     cleanup,
 } from '#rati/testing/index.js';
+
+takeReactReports('two renderers');
 
 /*
     `loadingDelayMs` — the island holds its loading slot back. A first load shows nothing; a
@@ -131,7 +134,7 @@ describe('loadingDelayMs — the client', () => {
         gates[0]!.resolve('first');
         await flush();
 
-        await handle.controls().refresh();
+        await act(() => handle.controls().refresh());
         await flush();
         expect(handle.text()).toBe('first');
 

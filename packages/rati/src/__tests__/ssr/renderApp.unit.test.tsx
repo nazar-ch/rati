@@ -85,7 +85,11 @@ describe('renderApp', () => {
     });
 
     test('a not-available load derives 404; a failed load derives 500', async () => {
-        const missing = await renderApp({ url: '/posts/missing', createApp });
+        const missing = await renderApp({
+            url: '/posts/missing',
+            createApp,
+            onError: () => {},
+        });
         expect(missing.kind).toBe('rendered');
         if (missing.kind === 'rendered') {
             expect(missing.status).toBe(404);
@@ -135,7 +139,9 @@ describe('renderApp', () => {
         const result = await renderApp({
             url: '/posts/broken',
             createApp,
-            onError: (error) => seen.push(error),
+            onError: (error) => {
+                seen.push(error);
+            },
         });
 
         // Two views of one failure, both live: the collector's `errors` is the server's

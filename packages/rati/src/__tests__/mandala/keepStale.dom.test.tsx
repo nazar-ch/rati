@@ -1,5 +1,8 @@
 import { describe, test, expect, afterEach } from 'vite-plus/test';
 
+import { act } from 'react';
+
+import { takeReactReports } from '#rati/__tests__/react-console/takeReactReports.js';
 import { island } from '#rati/island/island.js';
 import { useScope } from '#rati/mandala/channel.js';
 import { scope, input } from '#rati/scope/scope.js';
@@ -11,6 +14,8 @@ import {
     ssrRender,
     cleanup,
 } from '#rati/testing/index.js';
+
+takeReactReports('caught error');
 
 afterEach(cleanup);
 
@@ -118,7 +123,7 @@ describe('keepStale — the stale window', () => {
         gates[0]!.resolve('first');
         await flush();
 
-        await handle.controls().refresh();
+        await act(() => handle.controls().refresh());
         await flush();
 
         expect(handle.slot()).toBe('content');
@@ -296,7 +301,7 @@ describe('keepStale — what stays alive while stale', () => {
         });
         expect(handle.slot()).toBe('content');
 
-        source.setPending();
+        act(() => source.setPending());
         await flush();
 
         // Not a re-resolution: a live source going pending is the source's own contract,
