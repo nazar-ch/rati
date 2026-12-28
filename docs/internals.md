@@ -308,7 +308,9 @@ Both channels are worth asserting where a mount claims a clean hydration (`conso
 
 **Verifying SSR in a browser: use a visible tab.** React 19.2 gates the Suspense reveal on `requestAnimationFrame`, which never fires in a hidden or backgrounded tab — and since rati wraps every route in a boundary, a headless/background browser leaves the page at its loading slot forever. A healthy server-rendered page reads as a broken hydration, and any real bug on the page hides behind that. So before believing a hydration failure, check `document.hidden`; screenshot and step through SSR pages in a tab that is actually on screen.
 
-The gate runs as one command, bare `verify.ts`, the kit's standard battery (e.g. fmt, lint, typecheck, the doc and comment links, the full test suite). `yarn ci [stage…]` (scripts/ci.ts) runs what the battery does not, before a release or after a change to code a fuzz suite exercises, or to the packaging. The battery collects no `fuzz` file, so the `fuzz` stage runs the randomized suites, at a deep budget the environment's `FUZZ_RUNS` overrides. The `build` stage builds the library bundle with its `.d.ts` and both example apps, a release-time fact rather than a per-push one. Every stage runs even when an earlier one fails, and `yarn ci` exits non-zero when any fails.
+The gate before a pull request is `verify.ts at pr`: the kit's standard battery (e.g. fmt, lint, typecheck, the doc and comment links) and the test files the branch's changes reach. `verify.ts test <directory> --all` measures every test file under a directory but the `fuzz` ones, whatever the branch changed.
+
+`yarn ci [stage…]` (scripts/ci.ts) runs what the gate does not, before a release or after a change to code a fuzz suite exercises, or to the packaging. `verify.ts at pr` measures no `fuzz` file, so the `fuzz` stage runs the randomized suites, at a deep budget the environment's `FUZZ_RUNS` overrides. The `build` stage builds the library bundle with its `.d.ts` and both example apps, a fact of a release rather than of each pull request. Every stage runs even when an earlier one fails, and `yarn ci` exits non-zero when any fails.
 
 ## Toolchain
 
