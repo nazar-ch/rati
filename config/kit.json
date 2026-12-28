@@ -1,7 +1,7 @@
 // rati's jnana-kit manifest, JSONC; each field's contract is the kit's kit.schema.json.
 //
-// `$schema` names the INSTALLED copy, so the .yarnrc.yml pin picks the schema version as it picks
-// the gate (kit◊ASK-04). No gate reads the pointer: it buys an editor hint.
+// `$schema` names the INSTALLED copy, so the .yarnrc.yml pin picks the schema version
+// (kit◊ASK-04). No gate reads the pointer: it buys an editor hint.
 {
     "$schema": "../node_modules/@jnana-app/kit/kit.schema.json",
 

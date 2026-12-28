@@ -66,7 +66,7 @@ export async function main(
     if (unknown.length) {
         console.error(
             `unknown stage(s): ${unknown.join(', ')} (want: ${stages.map((stage) => stage.name).join(' | ')}).\n` +
-                `The pre-push gate is bare \`verify.ts\`, the kit's standard battery.`,
+                `The gate before a pull request is \`verify.ts at pr\`.`,
         );
         return 2;
     }
