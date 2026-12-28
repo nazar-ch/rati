@@ -298,23 +298,23 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@jnana-app/commands@https://packages.r2.jnana.app/jnana-app-commands/jnana-app-commands-0.0.37-709cfb8f570105907ed2e03fff6b9372.tgz":
-  version: 0.0.37
-  resolution: "@jnana-app/commands@https://packages.r2.jnana.app/jnana-app-commands/jnana-app-commands-0.0.37-709cfb8f570105907ed2e03fff6b9372.tgz"
-  checksum: 10/094e237cb5ede069768dd3d3c5ad8393ec8d4609ed1fdc2f1901371bf6990e6b7365cad57031465466d6d9a53f7a9bfe94c2c949a8cd247718316c7ab5895a56
+"@jnana-app/commands@https://packages.r2.jnana.app/jnana-app-commands/jnana-app-commands-0.0.38-cfecc3cb7d6cd2143d0a12ccc7f23917.tgz":
+  version: 0.0.38
+  resolution: "@jnana-app/commands@https://packages.r2.jnana.app/jnana-app-commands/jnana-app-commands-0.0.38-cfecc3cb7d6cd2143d0a12ccc7f23917.tgz"
+  checksum: 10/b41a1d16558ecd22c20a3cc5aeb309a8ecb66cbdd7221215205ba0749106ee547b45953883bb2ac703379c47e2e097a81419039b356c1fda93bde40752fb977a
   languageName: node
   linkType: hard
 
-"@jnana-app/kit@https://packages.r2.jnana.app/jnana-app-kit/jnana-app-kit-0.0.86-8c384e5b21cdf5b30802d2cbb76690b6.tgz":
-  version: 0.0.86
-  resolution: "@jnana-app/kit@https://packages.r2.jnana.app/jnana-app-kit/jnana-app-kit-0.0.86-8c384e5b21cdf5b30802d2cbb76690b6.tgz"
+"@jnana-app/kit@https://packages.r2.jnana.app/jnana-app-kit/jnana-app-kit-0.0.87-bd6ca371efd58caf8a4e320bc5e423fe.tgz":
+  version: 0.0.87
+  resolution: "@jnana-app/kit@https://packages.r2.jnana.app/jnana-app-kit/jnana-app-kit-0.0.87-bd6ca371efd58caf8a4e320bc5e423fe.tgz"
   dependencies:
     "@tsconfig/node26": "npm:^26.0.0"
     "@tsconfig/strictest": "npm:^2.0.8"
     "@tsconfig/vite-react": "npm:^8.1.1"
   peerDependencies:
     "@jnana-app/commands": ">=0.0.34"
-  checksum: 10/f690187cc81cc7831d0e09173d3bf95e75e0a2e6442c4ba033b6e61e210d7bf1fbfb030de27d3b0a4840f4f973562e01680c019a0f550ae4a0686acb44ed039a
+  checksum: 10/76be9873f1b9386576d3ad4f04e9f2aff06dcb2886808e0d235b5e51583d807695ad0c5edf00a0d7bcf34fd994cafd8ac9294007884eced574f6bd789b6c1e66
   languageName: node
   linkType: hard
 
