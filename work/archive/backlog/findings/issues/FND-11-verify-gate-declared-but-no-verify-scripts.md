@@ -1,7 +1,8 @@
 ---
 area: package.json, config/kit.json
 needs:
-status: draft
+status: dropped — the gate runs: config/kit.json holds no `verify` key, the runner of the kit reads no `verify:*` script, and `verify.ts at pr` exited 0 with 13 steps passed under @jnana-app/kit 0.0.88 (kit◊AT-32) (2026-12-29)
+was: draft
 ---
 
 # FND-11 — the declared verify gate cannot run: there are no `verify:*` scripts
