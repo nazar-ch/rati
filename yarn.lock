@@ -298,10 +298,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@jnana-app/commands@https://packages.r2.jnana.app/jnana-app-commands/jnana-app-commands-0.0.39-72e5585d6560e6b63e5a95f021beb15d.tgz":
-  version: 0.0.39
-  resolution: "@jnana-app/commands@https://packages.r2.jnana.app/jnana-app-commands/jnana-app-commands-0.0.39-72e5585d6560e6b63e5a95f021beb15d.tgz"
-  checksum: 10/6ae930c9443a4417347a4226955148ae00282465419dbfbfc88e0509ec4f45416e45ab6a19f5b49842aaa034852e2bbc1e06617e2e2f32075f9ad09fbdf47e12
+"@jnana-app/commands@https://packages.r2.jnana.app/jnana-app-commands/jnana-app-commands-0.0.40-05ba328b00b807cd80a0708a795552d5.tgz":
+  version: 0.0.40
+  resolution: "@jnana-app/commands@https://packages.r2.jnana.app/jnana-app-commands/jnana-app-commands-0.0.40-05ba328b00b807cd80a0708a795552d5.tgz"
+  checksum: 10/03011a8b42e5d7c8e5a961d5413d5bf7d9e0f9aea8f1fcc5fe3c2621266ead3691966de82143e3a0a45bafa92b5dde9903450bc95a9434a83bfbc956d304410f
   languageName: node
   linkType: hard
 
