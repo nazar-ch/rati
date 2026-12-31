@@ -113,7 +113,7 @@ export function createQuery<T>(
             error: null as SourceError | null,
             pending: false,
         },
-        { data: observable.ref, error: observable.ref },
+        {},
         { deep: false },
     );
 

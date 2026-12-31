@@ -69,7 +69,7 @@ export function pagedCollection<T, C = string, Item = T>(
     const map = itemMap<T, Item>(options);
     const state = observable(
         { records: [] as ReadonlyArray<PageRecord<T, C>> },
-        { records: observable.ref },
+        {},
         { deep: false },
     );
     let memoizedSource: Source<PagedCollection<T, C, Item>> | undefined;
