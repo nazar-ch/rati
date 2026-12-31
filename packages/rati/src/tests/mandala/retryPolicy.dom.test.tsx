@@ -2,7 +2,6 @@ import { describe, test, expect, afterEach, beforeEach, vi } from 'vite-plus/tes
 
 import { act } from 'react';
 
-import { takeReactReports } from '#rati/__tests__/react-console/takeReactReports.js';
 import { island } from '#rati/island/island.js';
 import {
     RetryPolicy,
@@ -13,6 +12,7 @@ import {
 import { scope, input } from '#rati/scope/scope.js';
 import { NotAvailableError, type SourceError } from '#rati/scope/source.js';
 import { flush, renderIsland, ssrRender, cleanup } from '#rati/testing/index.js';
+import { takeReactReports } from '#rati/tests/react-console/takeReactReports.js';
 
 takeReactReports('caught error');
 

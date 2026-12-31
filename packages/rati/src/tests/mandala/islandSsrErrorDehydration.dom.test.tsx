@@ -2,12 +2,12 @@ import { describe, test, expect, afterEach, vi } from 'vite-plus/test';
 
 import { act } from 'react';
 
-import { takeReactReports } from '#rati/__tests__/react-console/takeReactReports.js';
 import { island } from '#rati/island/island.js';
 import { scope, input } from '#rati/scope/scope.js';
 import { NotAvailableError, type SourceError } from '#rati/scope/source.js';
 import { serializeHydration } from '#rati/ssr/payload.js';
 import { cleanup, flush, prerenderToString, ssrRender } from '#rati/testing/index.js';
+import { takeReactReports } from '#rati/tests/react-console/takeReactReports.js';
 
 takeReactReports('caught error', 'two renderers');
 

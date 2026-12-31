@@ -13,7 +13,7 @@ import type { Parameters } from 'fast-check';
           FUZZ_SEED=<s>   pin the generator seed for a whole run
 
       - `verbose` is always on: a failure prints its `{ seed, path }` and the shrunk
-        counterexample. Replay with `FUZZ_SEED=<seed> vp run rati#test src/__tests__/fuzz/`, or
+        counterexample. Replay with `FUZZ_SEED=<seed> vp run rati#test src/tests/fuzz/`, or
         pin `{ seed, path }` into the property's params.
 */
 

@@ -2,7 +2,6 @@ import { describe, test, expect, afterEach } from 'vite-plus/test';
 
 import { act, type FC } from 'react';
 
-import { takeReactReports } from '#rati/__tests__/react-console/takeReactReports.js';
 import { island } from '#rati/island/island.js';
 import { scope, input, data, type LoadContext } from '#rati/scope/scope.js';
 import {
@@ -13,6 +12,7 @@ import {
     prerenderToString,
     renderIsland,
 } from '#rati/testing/index.js';
+import { takeReactReports } from '#rati/tests/react-console/takeReactReports.js';
 
 takeReactReports('caught error');
 

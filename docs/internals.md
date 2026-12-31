@@ -175,7 +175,7 @@ Experimental, MobX-backed (the entry shares the optional `mobx` peer with `rati/
 - `pagedCollection.ts` — the same two halves, wired by hand for the paged topology: an array of page queries anchoring cursor-to-predecessor, feeding `itemMap` directly through `onSuccess` (its rows are a concat across pages, not one getter). Pages materialize structurally: a `nextCursor` appends an unloaded tail record, `hasMore` derives from its existence, truncation drops stale successors when a refreshed page ends the list.
 - `mutation.ts`, `form.ts` + `field.ts`, `validators.ts` — the write side and staged edits; `form` reaches fields' server-error seam through the package-internal `FieldExternalErrors` symbol.
 
-Tests live in `src/__tests__/data/` — deferred-promise fakes walk every phase, no module mocking.
+Tests live in `src/tests/data/` — deferred-promise fakes walk every phase, no module mocking.
 
 ## SSR dehydration (`mandala/hydration.tsx` + `ssrSource.ts`)
 
@@ -243,7 +243,7 @@ One sibling gap stays open, on purpose (post-close review, 2026-07-17): a fragme
 
 That shell boots iff the template carries a literal mount node (`<div id="root">`), which the handler cannot know. Left as is: in the common case (comment deleted, mount node kept) the fallback is strictly better than a plain 500, the same misconfiguration throws the same loud error in dev through the same `fillTemplate`, and `onError` reports it on every production request.
 
-`createRoot(document)` is undocumented-but-real (the types, `isValidContainer`'s `nodeType === 9`, and browsers all take it; react.dev names `document` only under `hydrateRoot`). The maintainer accepted that on condition of the canary in `__tests__/ssr/wholeDocument.dom.test.tsx` — it mounts a synthesized document through `createRoot` and asserts a working page with `onRecoverableError` never fired, so a React release that narrows the container is rati's failure, not a consumer's.
+`createRoot(document)` is undocumented-but-real (the types, `isValidContainer`'s `nodeType === 9`, and browsers all take it; react.dev names `document` only under `hydrateRoot`). The maintainer accepted that on condition of the canary in `tests/ssr/wholeDocument.dom.test.tsx` — it mounts a synthesized document through `createRoot` and asserts a working page with `onRecoverableError` never fired, so a React release that narrows the container is rati's failure, not a consumer's.
 
 Note the assertion is that, and not a console spy: React reports a recovery to `onRecoverableError`, whose default is `reportGlobalError` — a console-only check passes right through a mismatch that React papered over. If the canary ever fires, the escape hatch is `hydrateRoot(document)` against the same shell (recovery reaches the same page, noisily).
 

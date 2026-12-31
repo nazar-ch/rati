@@ -6,13 +6,13 @@ import { act, Component, type FC, type ReactNode } from 'react';
 // reader) directly, not a router. The router tests use createTestRouter.
 import { render, screen, cleanup as rtlCleanup } from '@testing-library/react';
 
-import { takeReactReports } from '#rati/__tests__/react-console/takeReactReports.js';
 import { island } from '#rati/island/island.js';
 import { useScope } from '#rati/mandala/channel.js';
 import { route } from '#rati/router/route.js';
 import { useRouteContext } from '#rati/router/useRouteContext.js';
 import { scope, input, type ScopeComponent } from '#rati/scope/scope.js';
 import { controllableSource, createTestRouter, deferred, cleanup } from '#rati/testing/index.js';
+import { takeReactReports } from '#rati/tests/react-console/takeReactReports.js';
 
 takeReactReports('caught error');
 

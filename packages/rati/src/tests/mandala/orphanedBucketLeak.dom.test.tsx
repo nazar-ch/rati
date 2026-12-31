@@ -2,10 +2,10 @@ import { describe, test, expect, afterEach } from 'vite-plus/test';
 
 import { render, screen, cleanup, act } from '@testing-library/react';
 
-import { takeReactReports } from '#rati/__tests__/react-console/takeReactReports.js';
 import { island } from '#rati/island/island.js';
 import { scope, input } from '#rati/scope/scope.js';
 import { controllableSource, flush } from '#rati/testing/index.js';
+import { takeReactReports } from '#rati/tests/react-console/takeReactReports.js';
 
 takeReactReports('caught error');
 

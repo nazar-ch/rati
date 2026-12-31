@@ -20,7 +20,7 @@ import { buildHarness, readContent, readSlot, scopeSpecArb } from './scopeHarnes
     A drawn fraction ends mid-flight (`skipQuiesce`, situation S5): late settles stay inert and
     the ledger still balances. Another (`withProvide`) ends the scope in `.provide()`, carrying
     the lifecycle contract's `.provide()` half. Deep runs are manual:
-    `FUZZ_RUNS=<m> vp run rati#test src/__tests__/fuzz/`.
+    `FUZZ_RUNS=<m> vp run rati#test src/tests/fuzz/`.
 */
 
 // Non-vacuity across the whole run set: a green property that never refreshed with a changed

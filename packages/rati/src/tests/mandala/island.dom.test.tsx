@@ -6,7 +6,6 @@ import { act, createContext, StrictMode, useContext, type FC } from 'react';
 // island above; two sibling islands sharing a scope) — renderIsland covers everything else.
 import { render, screen, cleanup as rtlCleanup } from '@testing-library/react';
 
-import { takeReactReports } from '#rati/__tests__/react-console/takeReactReports.js';
 import { island } from '#rati/island/island.js';
 import { useScope, useOptionalScope } from '#rati/mandala/channel.js';
 import { scope, input, hook } from '#rati/scope/scope.js';
@@ -19,6 +18,7 @@ import {
     cleanup,
     type ControllableSource,
 } from '#rati/testing/index.js';
+import { takeReactReports } from '#rati/tests/react-console/takeReactReports.js';
 
 takeReactReports('caught error');
 

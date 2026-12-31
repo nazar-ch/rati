@@ -2,13 +2,13 @@ import { describe, test, expect, afterEach, vi } from 'vite-plus/test';
 
 import { act, type FC } from 'react';
 
-import { takeReactReports } from '#rati/__tests__/react-console/takeReactReports.js';
 import { dataTrace } from '#rati/debug/index.js';
 import { island } from '#rati/island/island.js';
 import { useScopeControls, type ScopeControls } from '#rati/mandala/controls.js';
 import { scope, input } from '#rati/scope/scope.js';
 import { NotAvailableError } from '#rati/scope/source.js';
 import { controllableSource, deferred, flush, renderIsland, cleanup } from '#rati/testing/index.js';
+import { takeReactReports } from '#rati/tests/react-console/takeReactReports.js';
 
 takeReactReports('caught error');
 
