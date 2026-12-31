@@ -51,7 +51,7 @@ export function mutation<Args extends unknown[], R>(
 ): Mutation<Args, R> {
     const state = observable(
         { pendingCount: 0, error: null as SourceError | null },
-        { error: observable.ref },
+        {},
         { deep: false },
     );
 

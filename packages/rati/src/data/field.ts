@@ -79,7 +79,7 @@ export function field<T>(initial: T, options: FieldOptions<NoInfer<T>> = {}): Fi
     const equalsFn = options.equals ?? Object.is;
     const state = observable(
         { value: initial, baseline: initial, errors: [] as readonly string[] },
-        { value: observable.ref, baseline: observable.ref, errors: observable.ref },
+        {},
         { deep: false },
     );
 

@@ -1,4 +1,6 @@
-import { comparer, isObservableObject, observable, runInAction } from 'mobx';
+import { isObservableObject, observable, runInAction } from 'mobx';
+
+import { shallowEqual } from './shallowEqual.js';
 
 /*
     The shared identity map under `collection` and `pagedCollection`, package-internal. A
@@ -9,7 +11,10 @@ import { comparer, isObservableObject, observable, runInAction } from 'mobx';
 
 export interface ItemMapOptions<T, Item> {
     key: (raw: T) => string;
-    /** Row equality deciding "unchanged → untouched". Default: `comparer.shallow`. */
+    /**
+     * Row equality deciding "unchanged → untouched". Default: shallow, where a nested plain
+     * object or array equals only itself.
+     */
     equals?: (a: T, b: T) => boolean;
     /**
      * Wraps rows in app instances, preserved across refreshes:
@@ -39,12 +44,8 @@ export interface ItemMap<T, Item> {
 }
 
 export function itemMap<T, Item>(options: ItemMapOptions<T, Item>): ItemMap<T, Item> {
-    const equalsFn = options.equals ?? ((a: T, b: T) => comparer.shallow(a, b));
-    const state = observable(
-        { items: [] as readonly Item[] },
-        { items: observable.ref },
-        { deep: false },
-    );
+    const equalsFn = options.equals ?? shallowEqual;
+    const state = observable({ items: [] as readonly Item[] }, {}, { deep: false });
     let entries = new Map<string, Entry<T, Item>>();
 
     function createItem(raw: T): Item {
