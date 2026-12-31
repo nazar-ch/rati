@@ -14,7 +14,7 @@
 
 ## Verify
 
-- `packages/rati/src/__tests__/router/routerSuspense.dom.test.tsx` carries Scope 4's three new cases.
+- `packages/rati/src/tests/router/routerSuspense.dom.test.tsx` carries Scope 4's three new cases.
 - Kill step: remove the forced commit and confirm the past-the-ceiling case goes red.
 - A release with the change, so jnana can bump its pin.
 

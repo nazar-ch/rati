@@ -20,7 +20,7 @@
         // import erases to. `import type` saying so verbatim is what makes them agree.
         "verbatimModuleSyntax": true
     },
-    // The test tree is its own program, __tests__/tsconfig.json.
-    "exclude": ["__tests__"],
+    // The test tree is its own program, tests/tsconfig.json.
+    "exclude": ["tests"],
     "include": ["."]
 }
