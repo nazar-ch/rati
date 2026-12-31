@@ -60,7 +60,7 @@ describe('upsert', () => {
     });
 
     test('a custom equals decides "unchanged": a differing non-key field is treated as equal and skipped', () => {
-        // Coarser than the default `comparer.shallow`: equality by id only, so the
+        // Coarser than the default equality: equality by id only, so the
         // title is ignored for change detection.
         const map = itemMap<Row, Row>({
             key: (row) => row.id,

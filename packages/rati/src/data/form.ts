@@ -67,7 +67,7 @@ export interface Form<F extends Record<string, Field<any>>> {
 export function form<F extends Record<string, Field<any>>>(fields: F): Form<F> {
     const state = observable(
         { isSubmitting: false, error: null as SourceError | null },
-        { error: observable.ref },
+        {},
         { deep: false },
     );
     const fieldList = Object.values(fields) as FieldInternal<unknown>[];

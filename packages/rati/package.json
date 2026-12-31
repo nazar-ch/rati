@@ -100,7 +100,7 @@
         "@types/react-dom": "~19.2.3",
         "fast-check": "^4.8.0",
         "jsdom": "^29.1.0",
-        "mobx": "^6.16.1",
+        "mobx": "^7.1.11",
         "react": "^19.2.7",
         "react-dom": "19.2.7",
         "vite": "catalog:",
@@ -109,7 +109,7 @@
         "vitest": "catalog:"
     },
     "peerDependencies": {
-        "mobx": "^6.15.0",
+        "mobx": "^6.15.0 || ^7.0.0",
         "react": "^19.2",
         "react-dom": "^19.2",
         "vite": "^6.0.0 || ^7.0.0 || ^8.0.0"

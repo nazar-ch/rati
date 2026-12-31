@@ -16,8 +16,8 @@
         "start": "NODE_ENV=production node serve.ts"
     },
     "dependencies": {
-        "mobx": "^6.16.1",
-        "mobx-react-lite": "^4.1.1",
+        "mobx": "^7.1.11",
+        "mobx-react-lite": "^5.1.4",
         "rati": "workspace:*",
         "react": "^19.2.7",
         "react-dom": "^19.2.7"
