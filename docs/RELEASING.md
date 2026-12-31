@@ -1,6 +1,6 @@
 # Releasing `rati`
 
-rati releases on two channels: every release the family installs is a prerelease that `kit.ts publish` cuts into the package bucket, and a public version reaches npm only by the maintainer's own command on the host (⭑DEV-20). Each release retitles CHANGELOG.md's `## Unreleased` section, whose entries land with the change (⭑DEV-11).
+rati releases on two channels: every release the family installs is a prerelease that `kit.ts publish` cuts into the package bucket, and a public version reaches npm only by the maintainer's own command on the host (⭑DEV-20). Each release retitles packages/rati/CHANGELOG.md's `## Unreleased` section, whose entries land with the change (⭑DEV-11).
 
 Before either release, read the `## Unreleased` entries: every removal names its replacement, and a rename that keeps an old import resolving with a new meaning says so — the 0.6.3 `Router` entry is the worked example. An empty `## Unreleased` releases as one line saying nothing consumer-visible changed.
 
@@ -14,7 +14,7 @@ Before either release, read the `## Unreleased` entries: every removal names its
 The tool uploads the archive and reads it back over its public URL before it commits anything. It then makes one commit, `<ID>: Release rati v<version>`, carrying:
 
 - the version in packages/rati/package.json;
-- CHANGELOG.md with `## Unreleased` retitled to `## <version> — <UTC day>` under a fresh `## Unreleased`;
+- packages/rati/CHANGELOG.md with `## Unreleased` retitled to `## <version> — <UTC day>` under a fresh `## Unreleased`;
 - the row it prepends to `packages/rati/manifest.json`, whose `url` is what a consumer pins.
 
 A run bumps its consumers to that `url` inside the run, before the release's pull request merges. A session leaves the bump to preflight's pin row in each consumer.
