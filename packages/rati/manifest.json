@@ -2,6 +2,15 @@
     "package": "rati",
     "releases": [
         {
+            "version": "0.7.2-beta.3",
+            "file": "rati-0.7.2-beta.3-eec01f7859bbd9774cc5235a00979c0b.tgz",
+            "url": "https://packages.r2.jnana.app/rati/rati-0.7.2-beta.3-eec01f7859bbd9774cc5235a00979c0b.tgz",
+            "sha256": "f8e7042251df1773be0ed419b0998a8e6a2a0dbbdf2e495c63fd8344939e29d2",
+            "payloadSha256": "eec01f7859bbd9774cc5235a00979c0b66bc5ebc2b7202c888f2ac48573fc486",
+            "size": 83286,
+            "publishedAt": "2026-12-31T09:11:37.636Z"
+        },
+        {
             "version": "0.7.2-beta.2",
             "file": "rati-0.7.2-beta.2-15cef84f1a313bbda5bb314c6de50d54.tgz",
             "url": "https://packages.r2.jnana.app/rati/rati-0.7.2-beta.2-15cef84f1a313bbda5bb314c6de50d54.tgz",
