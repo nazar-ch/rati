@@ -8,7 +8,7 @@ import { controllableSource, deferred, flush, renderIsland, cleanup } from '#rat
 /*
     @kit long: 2
     The Suspense-produced situations React makes possible around a committed island — pins
-    10-12, one per situation in packages/rati/src/__tests__/suspense-situations.md (S4, S5, S8).
+    10-12, one per situation in packages/rati/src/tests/suspense-situations.md (S4, S5, S8).
     They assert the contract, never the mechanism: the ledger's BOUNDS — no second attach of a
     live entry, balance at teardown — not its event sequence.
 

@@ -186,7 +186,7 @@ export const ERROR_TESTID = 'fuzz-error';
 /**
  * The slot node, if it is ON SCREEN: a suspending update keeps the old subtree mounted but
  * hidden beside the fallback, so `querySelector` alone excuses every loading-slot flash
- * (packages/rati/src/__tests__/suspense-situations.md).
+ * (packages/rati/src/tests/suspense-situations.md).
  */
 function visibleNode(container: HTMLElement, testid: string): Element | null {
     const node = container.querySelector(`[data-testid="${testid}"]`);

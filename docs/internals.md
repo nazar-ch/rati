@@ -81,7 +81,7 @@ src/
 
 A level's data cells (and its source list) are built once into a `Bucket` held on the mandala component's `useRef` — **not** on the Step's fiber. A Step that `use()`s a pending promise suspends, and React discards the suspended render's fiber; a Step-local cell would be rebuilt on the retry, re-run its load, and re-suspend on a brand-new promise forever. Holding the bucket on the committed mandala ref makes the load run once per inner-tree generation. The bucket array is rebuilt only when the inner tree remounts (`treeKey` = inputs version + retry counter).
 
-The full catalog of Suspense-produced situations this design answers is `packages/rati/src/__tests__/suspense-situations.md`.
+The full catalog of Suspense-produced situations this design answers is `packages/rati/src/tests/suspense-situations.md`.
 
 ### Lifecycle & teardown ordering (structural)
 
@@ -282,7 +282,7 @@ The public face is the `Router` interface (`router.ts`): table-blind, typed off 
 
 ## Testing
 
-Suites live in `packages/rati/src/__tests__/` (e.g. the deterministic `mandala/`, `router/` and `scope/`, the randomized `fuzz/`). The testing strategy (e.g. the contract-altitude rule, the deterministic pin list, the fuzz harness design) is work/archive/mandala-testing.md; the execution effort is work/archive/efforts/mandala-fuzz/README.md. Suspense-facing testing rules (the async-act mount requirement above all) are cataloged in `packages/rati/src/__tests__/suspense-situations.md`.
+Suites live in `packages/rati/src/tests/` (e.g. the deterministic `mandala/`, `router/` and `scope/`, the randomized `fuzz/`). The testing strategy (e.g. the contract-altitude rule, the deterministic pin list, the fuzz harness design) is work/archive/mandala-testing.md; the execution effort is work/archive/efforts/mandala-fuzz/README.md. Suspense-facing testing rules (the async-act mount requirement above all) are cataloged in `packages/rati/src/tests/suspense-situations.md`.
 
 The utilities the suites lean on ship as the public **`rati/testing`** entry (`src/testing/` — `deferred`, `flush`, `controllableSource`, `renderIsland`, `createTestRouter`, `prerenderToString`/`ssrRender`), so both a consumer and rati's own suites use one implementation.
 
@@ -316,7 +316,7 @@ The gate before a pull request is `verify.ts at pr`: the kit's standard battery 
 
 rati runs on **Vite+** (`vp` — bundles Vite/Rolldown, Vitest, oxlint, oxfmt). Lint/format config lives in the root `vite.config.ts` `lint`/`fmt` blocks (no eslint/prettier); Node is pinned to 26 via `devEngines.runtime`.
 
-Types: **tsc** — the released **TypeScript 7** native compiler (the `typescript` 7.0.x dep; Yarn is pinned ≥ 4.17.1 in `packageManager` for the berry#7190 gate, without which the first install crashes). `verify.ts typecheck` runs `tsc -b` over every `tsconfig.json` the working tree holds, each directory's own program (`packages/rati/src/` for the library, `packages/rati/src/__tests__/` for the test tree, a package root for its configs), because the type-aware linter reads every file under the nearest `tsconfig.json`; `vp run build` emits `.d.ts` via `tsc -p tsconfig.build.json`, and `verify.ts typecheck` holds the `*.test-d.ts` files, which vitest never collects.
+Types: **tsc** — the released **TypeScript 7** native compiler (the `typescript` 7.0.x dep; Yarn is pinned ≥ 4.17.1 in `packageManager` for the berry#7190 gate, without which the first install crashes). `verify.ts typecheck` runs `tsc -b` over every `tsconfig.json` the working tree holds, each directory's own program (`packages/rati/src/` for the library, `packages/rati/src/tests/` for the test tree, a package root for its configs), because the type-aware linter reads every file under the nearest `tsconfig.json`; `vp run build` emits `.d.ts` via `tsc -p tsconfig.build.json`, and `verify.ts typecheck` holds the `*.test-d.ts` files, which vitest never collects.
 
 That emit is why every relative import in `src` ends in `.js` (a directory as `<dir>/index.js`): the declaration files copy the specifier verbatim, and an extensionless one is unresolvable to a consumer on `moduleResolution: nodenext` — `skipLibCheck` then degrades the whole imported surface to `any` instead of reporting it (kit◊KC-42). `bundler` resolution here, and Vite's own resolver, both substitute the `.ts`/`.tsx` source for the `.js` specifier, so the source side is unaffected.
 

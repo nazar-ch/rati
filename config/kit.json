@@ -9,8 +9,8 @@
 
     "sizeExempt": {
         "dirFiles": [
-            { "path": "packages/rati/src/__tests__/mandala", "reason": "past the limit when the size gate landed, and exempt until its split" },
-            { "path": "packages/rati/src/__tests__/router", "reason": "past the limit when the size gate landed, and exempt until its split" },
+            { "path": "packages/rati/src/tests/mandala", "reason": "past the limit when the size gate landed, and exempt until its split" },
+            { "path": "packages/rati/src/tests/router", "reason": "past the limit when the size gate landed, and exempt until its split" },
         ],
     },
 

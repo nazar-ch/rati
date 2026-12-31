@@ -19,7 +19,7 @@ import { flush } from '#rati/testing/index.js';
       - TARGETS ARE PICKED AT RUN TIME: a command's `pick` nat indexes the model's currently
         legal targets, since a key generated up front makes most commands inapplicable.
       - EVERY MUTATION RUNS INSIDE `act`, then one fixed flush: React delivers a Suspense retry a
-        tick after the resolution (packages/rati/src/__tests__/suspense-situations.md). Never
+        tick after the resolution (packages/rati/src/tests/suspense-situations.md). Never
         poll-until-green.
 
     The invariants: slot correctness, no-blank, convergence, identity stability, run-count upper
