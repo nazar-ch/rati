@@ -12,8 +12,8 @@ import { shallowEqual } from './shallowEqual.js';
 export interface ItemMapOptions<T, Item> {
     key: (raw: T) => string;
     /**
-     * Row equality deciding "unchanged → untouched". Default: shallow, where a nested object or
-     * array equals only itself.
+     * Row equality deciding "unchanged → untouched". Default: shallow, where a nested plain
+     * object or array equals only itself.
      */
     equals?: (a: T, b: T) => boolean;
     /**

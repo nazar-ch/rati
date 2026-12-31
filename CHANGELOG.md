@@ -8,7 +8,7 @@ What breaks and what it maps to, per release, because rati is pre-1.0, every bum
 
 Changed:
 
-- **The `mobx` peer admits MobX 7: `^6.15.0 || ^7.0.0`.** One build runs on both majors, with the same types and behavior, so an app changes nothing, whether it stays on 6 or moves to 7.
+- **The `mobx` peer admits MobX 7: `^6.15.0 || ^7.0.0`.** One build runs on both majors with the same types and behavior, so nothing changes in how an app uses rati, whether the app stays on 6 or moves to 7.
 
 ## 0.7.2-beta.2 — 2026-10-31
 

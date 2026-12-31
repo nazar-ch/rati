@@ -1,7 +1,7 @@
 // Ported from https://github.com/mobxjs/mobx/blob/mobx%406.16.1/packages/mobx/src/utils/eq.ts, the
 // `comparer.shallow` of MobX 6: MobX 7 exports it under another name, and no name is in both.
 
-/** Whether two rows hold the same members, each compared by value and none entered. */
+/** Whether two rows hold the same members, where a plain object or an array equals only itself. */
 export function shallowEqual(a: unknown, b: unknown): boolean {
     return equalWithin(a, b, 1);
 }
@@ -31,7 +31,7 @@ function equalWithin(a: unknown, b: unknown, depth: number): boolean {
         // By tag, which an observable map or set shares with a plain one.
         case '[object Map]':
         case '[object Set]':
-            return entriesEqual(a as Collection, b as Collection, depth);
+            return entriesEqual(a as MapOrSet, b as MapOrSet, depth);
         case '[object Array]':
             return depth > 0 && elementsEqual(a as unknown[], b as unknown[], depth - 1);
         default:
@@ -40,10 +40,10 @@ function equalWithin(a: unknown, b: unknown, depth: number): boolean {
     }
 }
 
-type Collection = ReadonlyMap<unknown, unknown> | ReadonlySet<unknown>;
+type MapOrSet = ReadonlyMap<unknown, unknown> | ReadonlySet<unknown>;
 
 /** In iteration order. The entry pairs are a level of their own, so `depth` passes unspent. */
-function entriesEqual(a: Collection, b: Collection, depth: number): boolean {
+function entriesEqual(a: MapOrSet, b: MapOrSet, depth: number): boolean {
     const entriesOfA = [...a.entries()];
     const entriesOfB = [...b.entries()];
     return (
