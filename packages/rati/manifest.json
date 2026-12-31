@@ -9,6 +9,15 @@
             "payloadSha256": "15cef84f1a313bbda5bb314c6de50d545acca6025d94ad0417266609d2dfcb21",
             "size": 82715,
             "publishedAt": "2026-10-31T04:51:57.970Z"
+        },
+        {
+            "version": "0.7.2-beta.1",
+            "file": "rati-0.7.2-beta.1-5169775ef29fae053f2ced00d9385f4b.tgz",
+            "url": "https://packages.r2.jnana.app/rati/rati-0.7.2-beta.1-5169775ef29fae053f2ced00d9385f4b.tgz",
+            "sha256": "b35490a3984f99d0c3fa7023d13fcd9bda05b0005ef3416a51597c9d5dc550ff",
+            "payloadSha256": "5169775ef29fae053f2ced00d9385f4bb89babafce0ea7fc065fe6e6882954ad",
+            "size": 82714,
+            "publishedAt": "2026-10-31T04:27:44.000Z"
         }
     ]
 }
