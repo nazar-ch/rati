@@ -81,7 +81,7 @@ src/
 
 A level's data cells (and its source list) are built once into a `Bucket` held on the mandala component's `useRef` — **not** on the Step's fiber. A Step that `use()`s a pending promise suspends, and React discards the suspended render's fiber; a Step-local cell would be rebuilt on the retry, re-run its load, and re-suspend on a brand-new promise forever. Holding the bucket on the committed mandala ref makes the load run once per inner-tree generation. The bucket array is rebuilt only when the inner tree remounts (`treeKey` = inputs version + retry counter).
 
-The full catalog of Suspense-produced situations this design answers is `packages/rati/src/__tests__/suspense-situations.md`.
+The full catalog of Suspense-produced situations this design answers is `packages/rati/src/tests/suspense-situations.md`.
 
 ### Lifecycle & teardown ordering (structural)
 
@@ -175,7 +175,7 @@ Experimental, MobX-backed (the entry shares the optional `mobx` peer with `rati/
 - `pagedCollection.ts` — the same two halves, wired by hand for the paged topology: an array of page queries anchoring cursor-to-predecessor, feeding `itemMap` directly through `onSuccess` (its rows are a concat across pages, not one getter). Pages materialize structurally: a `nextCursor` appends an unloaded tail record, `hasMore` derives from its existence, truncation drops stale successors when a refreshed page ends the list.
 - `mutation.ts`, `form.ts` + `field.ts`, `validators.ts` — the write side and staged edits; `form` reaches fields' server-error seam through the package-internal `FieldExternalErrors` symbol.
 
-Tests live in `src/__tests__/data/` — deferred-promise fakes walk every phase, no module mocking.
+Tests live in `src/tests/data/` — deferred-promise fakes walk every phase, no module mocking.
 
 ## SSR dehydration (`mandala/hydration.tsx` + `ssrSource.ts`)
 
@@ -243,7 +243,7 @@ One sibling gap stays open, on purpose (post-close review, 2026-07-17): a fragme
 
 That shell boots iff the template carries a literal mount node (`<div id="root">`), which the handler cannot know. Left as is: in the common case (comment deleted, mount node kept) the fallback is strictly better than a plain 500, the same misconfiguration throws the same loud error in dev through the same `fillTemplate`, and `onError` reports it on every production request.
 
-`createRoot(document)` is undocumented-but-real (the types, `isValidContainer`'s `nodeType === 9`, and browsers all take it; react.dev names `document` only under `hydrateRoot`). The maintainer accepted that on condition of the canary in `__tests__/ssr/wholeDocument.dom.test.tsx` — it mounts a synthesized document through `createRoot` and asserts a working page with `onRecoverableError` never fired, so a React release that narrows the container is rati's failure, not a consumer's.
+`createRoot(document)` is undocumented-but-real (the types, `isValidContainer`'s `nodeType === 9`, and browsers all take it; react.dev names `document` only under `hydrateRoot`). The maintainer accepted that on condition of the canary in `tests/ssr/wholeDocument.dom.test.tsx` — it mounts a synthesized document through `createRoot` and asserts a working page with `onRecoverableError` never fired, so a React release that narrows the container is rati's failure, not a consumer's.
 
 Note the assertion is that, and not a console spy: React reports a recovery to `onRecoverableError`, whose default is `reportGlobalError` — a console-only check passes right through a mismatch that React papered over. If the canary ever fires, the escape hatch is `hydrateRoot(document)` against the same shell (recovery reaches the same page, noisily).
 
@@ -282,7 +282,7 @@ The public face is the `Router` interface (`router.ts`): table-blind, typed off 
 
 ## Testing
 
-Suites live in `packages/rati/src/__tests__/` (e.g. the deterministic `mandala/`, `router/` and `scope/`, the randomized `fuzz/`). The testing strategy (e.g. the contract-altitude rule, the deterministic pin list, the fuzz harness design) is work/archive/mandala-testing.md; the execution effort is work/archive/efforts/mandala-fuzz/README.md. Suspense-facing testing rules (the async-act mount requirement above all) are cataloged in `packages/rati/src/__tests__/suspense-situations.md`.
+Suites live in `packages/rati/src/tests/` (e.g. the deterministic `mandala/`, `router/` and `scope/`, the randomized `fuzz/`). The testing strategy (e.g. the contract-altitude rule, the deterministic pin list, the fuzz harness design) is work/archive/mandala-testing.md; the execution effort is work/archive/efforts/mandala-fuzz/README.md. Suspense-facing testing rules (the async-act mount requirement above all) are cataloged in `packages/rati/src/tests/suspense-situations.md`.
 
 The utilities the suites lean on ship as the public **`rati/testing`** entry (`src/testing/` — `deferred`, `flush`, `controllableSource`, `renderIsland`, `createTestRouter`, `prerenderToString`/`ssrRender`), so both a consumer and rati's own suites use one implementation.
 
@@ -316,7 +316,7 @@ The gate before a pull request is `verify.ts at pr`: the kit's standard battery 
 
 rati runs on **Vite+** (`vp` — bundles Vite/Rolldown, Vitest, oxlint, oxfmt). Lint/format config lives in the root `vite.config.ts` `lint`/`fmt` blocks (no eslint/prettier); Node is pinned to 26 via `devEngines.runtime`.
 
-Types: **tsc** — the released **TypeScript 7** native compiler (the `typescript` 7.0.x dep; Yarn is pinned ≥ 4.17.1 in `packageManager` for the berry#7190 gate, without which the first install crashes). `verify.ts typecheck` runs `tsc -b` over every `tsconfig.json` the working tree holds, each directory's own program (`packages/rati/src/` for the library, `packages/rati/src/__tests__/` for the test tree, a package root for its configs), because the type-aware linter reads every file under the nearest `tsconfig.json`; `vp run build` emits `.d.ts` via `tsc -p tsconfig.build.json`, and `verify.ts typecheck` holds the `*.test-d.ts` files, which vitest never collects.
+Types: **tsc** — the released **TypeScript 7** native compiler (the `typescript` 7.0.x dep; Yarn is pinned ≥ 4.17.1 in `packageManager` for the berry#7190 gate, without which the first install crashes). `verify.ts typecheck` runs `tsc -b` over every `tsconfig.json` the working tree holds, each directory's own program (`packages/rati/src/` for the library, `packages/rati/src/tests/` for the test tree, a package root for its configs), because the type-aware linter reads every file under the nearest `tsconfig.json`; `vp run build` emits `.d.ts` via `tsc -p tsconfig.build.json`, and `verify.ts typecheck` holds the `*.test-d.ts` files, which vitest never collects.
 
 That emit is why every relative import in `src` ends in `.js` (a directory as `<dir>/index.js`): the declaration files copy the specifier verbatim, and an extensionless one is unresolvable to a consumer on `moduleResolution: nodenext` — `skipLibCheck` then degrades the whole imported surface to `any` instead of reporting it (kit◊KC-42). `bundler` resolution here, and Vite's own resolver, both substitute the `.ts`/`.tsx` source for the `.js` specifier, so the source side is unaffected.
 

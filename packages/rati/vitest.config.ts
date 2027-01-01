@@ -15,7 +15,7 @@ export default defineKitConfig({
                 url: 'http://localhost/',
             },
         },
-        include: ['src/__tests__/**/*.test.{ts,tsx}'],
+        include: ['src/tests/**/*.test.{ts,tsx}'],
         setupFiles: ['./vitest.setup.ts'],
         // Never `typecheck.enabled`: vitest prints an unmarked notice at each start under it, and the
         // gate's `typecheck` step compiles every `*.test-d.ts` with the rest of the test tree.
