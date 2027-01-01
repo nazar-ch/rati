@@ -1,3 +1,4 @@
+import { TEST_SUPPORT_GLOBS } from '@jnana-app/kit/lib/test-support';
 import { fmt, lint, runTasks } from '@jnana-app/kit/vite';
 import { staged } from '@jnana-app/kit/vite/staged';
 import { defineConfig } from 'vite-plus';
@@ -60,6 +61,19 @@ export default defineConfig({
                 },
                 env: {
                     node: true,
+                },
+            },
+            {
+                // Off over the whole of test support: the suites that exist break these rules, and
+                // no record plans their conversion.
+                files: [...TEST_SUPPORT_GLOBS],
+                rules: {
+                    'typescript/no-unsafe-type-assertion': 'off',
+                    'typescript/no-unsafe-assignment': 'off',
+                    'typescript/no-unsafe-return': 'off',
+                    'typescript/no-unsafe-argument': 'off',
+                    'typescript/no-unsafe-member-access': 'off',
+                    'typescript/no-unsafe-call': 'off',
                 },
             },
         ],
