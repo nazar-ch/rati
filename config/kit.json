@@ -87,6 +87,21 @@
         "reason": "rati is outside the targets of the effort that brings the runtime's permission flags to test runners (kit◊TB-31)",
     },
 
+    "testPins": {
+        "tests/ambient": {
+            "state": "off",
+            "reason": "rati is outside the targets of kit◊test-bounds, the effort that moved this rule into the scan",
+        },
+        "tests/copy-selector": {
+            "state": "off",
+            "reason": "rati is outside the targets of kit◊test-bounds, the effort that moved this rule into the scan",
+        },
+        "tests/error-message": {
+            "state": "off",
+            "reason": "rati is outside the targets of kit◊test-bounds, the effort that moved this rule into the scan",
+        },
+    },
+
     "productDocs": {
         "state": "off",
         "reason": "rati's product lines carry `{proposed}`, the lifecycle token kit◊SYS-76 removed from the lines' grammar, and the user handles them apart from the gate (kit◊SYS-65#8); the change that converts them deletes the key",
